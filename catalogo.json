@@ -1,286 +1,6 @@
 {
   "catalog": [
     {
-      "title": "Two Face",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1D9y7NY5lGMPzLuq4ihBB_cEVUSAuaDkG",
-      "link": "https://drive.google.com/uc?id=1a0eenraLzsUGj3eRVADppMQjeLdVBVf5&export=download",
-      "format": "ZIP",
-      "date": 1796156431063
-    },
-    {
-      "title": "Big Smoke Multipart No-AMS",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Vg_4VCQGAbFFEQhUvToY0JqD5t3D7D4t",
-      "link": "https://drive.google.com/uc?id=12J40JkwyaNdsD6ID8upNHmf_3sbF8dNo&export=download",
-      "format": "ZIP",
-      "date": 1796156436418
-    },
-    {
-      "title": "Tarmania Dracula",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1oeuE6JyD9E4uMu2kSbtKEx78A48lctsK",
-      "link": "https://drive.google.com/uc?id=1y2wwCboZ8VO81D-RUwZX7auMgCzXDG5q&export=download",
-      "format": "ZIP",
-      "date": 1796153092039
-    },
-    {
-      "title": "Silent Hill Nurse",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1aeoKryDOucDJenTEK1vCFA44g8t7ArhF",
-      "link": "https://drive.google.com/uc?id=1q4DAn2qHBPp7Zr-ECEw0LZXOh6tGbbQ0&export=download",
-      "format": "ZIP",
-      "date": 1796153221969
-    },
-    {
-      "title": "Penny Wise Girl",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1NsF5rTVNQc8pd5TflDKkAIRQHWkccbj-",
-      "link": "https://drive.google.com/uc?id=10quUerGvUrq4PWyE3WlQkUB56pXgMnPH&export=download",
-      "format": "ZIP",
-      "date": 1796153202924
-    },
-    {
-      "title": "Penny Wise",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1vrUs4FeKJFp2LylvMEllCb43IeF5q-nT",
-      "link": "https://drive.google.com/uc?id=1xy_MIgLRBQi4Z6aG_tlhWeIjLT-8NOBz&export=download",
-      "format": "ZIP",
-      "date": 1796153297279
-    },
-    {
-      "title": "Oogie Boogie Peaky",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1HeDrmg5F-DY06aACzeHbnPGiN8Kv5wuc",
-      "link": "https://drive.google.com/uc?id=1RhRPw85VUmFbFTzSR4Mqkr1kEvsJQRZG&export=download",
-      "format": "ZIP",
-      "date": 1796153272118
-    },
-    {
-      "title": "Minion Frankenstein",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jclV70DB7r_8bwywNuq6U4bzVuldGxWG",
-      "link": "https://drive.google.com/uc?id=1XW0u2IJ4dtlvZA3e8z4enupOlrvraVSQ&export=download",
-      "format": "ZIP",
-      "date": 1796153320886
-    },
-    {
-      "title": "Mario Peaky Blinders",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=15jNVFUhHeaZHzh7TRJp5tYx1-l3V-pih",
-      "link": "https://drive.google.com/uc?id=1h1pfB0bsgxEef_4o3YyycPwrf81uDAMj&export=download",
-      "format": "ZIP",
-      "date": 1796153346421
-    },
-    {
-      "title": "AnnaBella mix Betty Boop",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1TF4rQrm0LsFkzhO9D-G2t4PXI7kB1FGS",
-      "link": "https://drive.google.com/uc?id=1JeKaWJ-l8P4JtZ7xX73yf5VcdFYN9ryx&export=download",
-      "format": "ZIP",
-      "date": 1796153371446
-    },
-    {
-      "title": "Mario LeatherFace",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1L1C2xzE3ntAoVvxwMpY5uIt3SOXK8BCV",
-      "link": "https://drive.google.com/uc?id=1TVUteLz-bswrsuYyACsXHDoSI-uGidV5&export=download",
-      "format": "ZIP",
-      "date": 1796150420946
-    },
-    {
-      "title": "Lola Peaky Blinders",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1hyzk4LUS5MOeogKcqbnBZkd9X6rMf9yD",
-      "link": "https://drive.google.com/uc?id=1akl49MNUuX9l8u9P7gbgdd2VKRHlJiGn&export=download",
-      "format": "ZIP",
-      "date": 1796150561322
-    },
-    {
-      "title": "Frankenstein",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=16lpDpxrDGiTjdHsXKTFLeWBVkJBNOyO9",
-      "link": "https://drive.google.com/uc?id=1lCml4F43FjVYf9p8r8W1IQFJqIuhv5X1&export=download",
-      "format": "ZIP",
-      "date": 1796150458065
-    },
-    {
-      "title": "Daffy Krueger",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Yylh-Rcz4yZlupeEHwq4j1pNFAhkLkyp",
-      "link": "https://drive.google.com/uc?id=1d3ojjV-L_meNrD6PqSylKpY_DSIaLfwD&export=download",
-      "format": "ZIP",
-      "date": 1796150532138
-    },
-    {
-      "title": "Cat Women _ Urban Vibes",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=12mrwHhOmdrjoAYeigHBZ61qi3V_YeFEe",
-      "link": "https://drive.google.com/uc?id=1YBWALdmaUU3sHVoPxz_VRSe07C8hmu1U&export=download",
-      "format": "ZIP",
-      "date": 1796150482423
-    },
-    {
-      "title": "Bug Bunny Pearky",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xGNEcrJkZccoyKY4osFcr1sLnrl_ADzm",
-      "link": "https://drive.google.com/uc?id=1dPSz_uwDvo6SlVObBPb6chza4oMX6Dwr&export=download",
-      "format": "ZIP",
-      "date": 1796151382493
-    },
-    {
-      "title": "Wonder Woman - Amazon Warrior Edition",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1RVAgVbwA_B_ALLHS3UlH2iyS5p6KM1Kv",
-      "link": "https://drive.google.com/uc?id=1pYjB9z5FHcKtlOB6XvIeovHyT_sR-ZCL&export=download",
-      "format": "ZIP",
-      "date": 1796150942333
-    },
-    {
-      "title": "Spider Man Basket",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1QdCJ4SB-iD39aUhibpzvI8-o7vPgOmot",
-      "link": "https://drive.google.com/uc?id=1mAj-gPdCQ7C7kVJQCWDtoxJ5QMglu8Na&export=download",
-      "format": "ZIP",
-      "date": 1796151030990
-    },
-    {
-      "title": "TAZ THE TASMANIAN DEVIL URBAN — CHRISTMAS EDITION",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1CPA5BVlb6Kz-UNFMkRUaDMdv6H20ASnQ",
-      "link": "https://drive.google.com/uc?id=1sq-rsTERsOrQu33G5Jj5OVvLT4IiZi4c&export=download",
-      "format": "ZIP",
-      "date": 1796151530847
-    },
-    {
-      "title": "Deadshot",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=15dIUqJN7VPWZ2kFcxTEEYorusYgqf6OF",
-      "link": "https://drive.google.com/uc?id=1TELL12Dpky8UgfwqgZdx5j0ogWa788wu&export=download",
-      "format": "ZIP",
-      "date": 1796151331408
-    },
-    {
-      "title": "The Penguin",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11_DCh1JHerRFTBhMVI1ibbXMObDrZEbp",
-      "link": "https://drive.google.com/uc?id=1mQTdNapBojAYDU6CNVcPT0r-p6D58OCj&export=download",
-      "format": "ZIP",
-      "date": 1796151688337
-    },
-    {
-      "title": "Grinch HipHop",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11fwOqi2ZQt4ngN8xzriomgqmhiPP4YnW",
-      "link": "https://drive.google.com/uc?id=1IU7S1w5CpxVzqIbkaNtTjy3hmOrOe33K&export=download",
-      "format": "ZIP",
-      "date": 1796152058938
-    },
-    {
-      "title": "Ghostface Slasher",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11KR85MPX_GDGPJN4ikd0h_qo4ksRtBac",
-      "link": "https://drive.google.com/uc?id=15hmks9cmao6UhF1Srfh39UcVi8k3vQFe&export=download",
-      "format": "3MF",
-      "date": 1796151712164
-    },
-    {
-      "title": "Western Cowboy Wile E. Coyote",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1GknHui2X3ADanR-M1T4OhRLNPtqIUKnV",
-      "link": "https://drive.google.com/uc?id=1TViYWw4DOVQ7Ofk2IpEFTnrVV_cwc-Ua&export=download",
-      "format": "3MF",
-      "date": 1796152082488
-    },
-    {
-      "title": "MAESTRO HULK MULTIPART NO AMS",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mDRnLOUKw3zVAim55ktY80OIVQbfTZMV",
-      "link": "https://drive.google.com/uc?id=1swPABhCu2dhz4WyCtunZaulxRg-VtE7c&export=download",
-      "format": "ZIP",
-      "date": 1796151754016
-    },
-    {
-      "title": "YELENA BELOVA Multipart No-AMS",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=17kuBQuKY0Ay0lTfvBwqFjTeYFJ3vao4h",
-      "link": "https://drive.google.com/uc?id=1AClhlfjSZgShX5W8HZ6IaJRG0cl-hASq&export=download",
-      "format": "ZIP",
-      "date": 1796152138045
-    },
-    {
-      "title": "Flexi Factory Viking",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1i3LK5jMjj-1EPMz7MEj8VTRbyKKO6DRC",
-      "link": "https://drive.google.com/uc?id=17Cu6nYL8O7Nspdrx7FJQ_dKlwOgpZDaK&export=download",
-      "format": "ZIP",
-      "date": 1796151960713
-    },
-    {
-      "title": "Doctor Doom",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rqzbNFKXexWdsObWJQJzPOw76klDMKN4",
-      "link": "https://drive.google.com/uc?id=1uxnKpcyXx2nN1UVclOOCZoKtzDlJIhAq&export=download",
-      "format": "ZIP",
-      "date": 1796152010187
-    },
-    {
-      "title": "Ganondorf Corrigido",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-Wqeezw5VnPAJab2GBpKm9hdG3qEujv1",
-      "link": "https://drive.google.com/uc?id=1Xn_Dlxw5K5hk_fZa2e-0MuVg9MC4plAM&export=download",
-      "format": "ZIP",
-      "date": 1796152267019
-    },
-    {
-      "title": "Thanos Flexi Mini",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=19mz0n5ZU1ypPcc4CdZjp0rP_8riljnbw",
-      "link": "https://drive.google.com/uc?id=1n5PiJSfws0WGZsF4dmzUtVKeOK130cFb&export=download",
-      "format": "ZIP",
-      "date": 1796152499547
-    },
-    {
-      "title": "Jiraiya sage version",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1P9GUkFCyT9ocK8RJGA7V4KA2fpU_X9JD",
-      "link": "https://drive.google.com/uc?id=1driEBGUedo0RNyehVECqBVqKCq5jqjtL&export=download",
-      "format": "3MF",
-      "date": 1796152170889
-    },
-    {
-      "title": "Piccolo 40 cm",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1sQaD9UsQLtEiAIzTQB8uM4LXX5CwlEMe",
-      "link": "https://drive.google.com/uc?id=1LIot515BdOfnzXKbslRu52Gf4OuFOvSP&export=download",
-      "format": "ZIP",
-      "date": 1796152363403
-    },
-    {
-      "title": "STORM X-MEN 97",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1da_Xz8ifEfA18JJej7htMP-McLcsMs6w",
-      "link": "https://drive.google.com/uc?id=1OmThvogD45882jQ2MNpHr6XMY4CEA4iz&export=download",
-      "format": "ZIP",
-      "date": 1796153062570
-    },
-    {
-      "title": "GOOFY URBAN — GRAFFITI EDITION",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1d2ZN-1GShVerInCvNCcv8DOhmISTQ6QR",
-      "link": "https://drive.google.com/uc?id=1n9h1XxqsPKA-ErOmErua6wQZEVcEgGLX&export=download",
-      "format": "ZIP",
-      "date": 1796152749633
-    },
-    {
-      "title": "SPIKE BULLDOG URBAN — GRAFFITI EDITION",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Nez56nDu3sobx34maxxXxKGLpVqAgkpf",
-      "link": "https://drive.google.com/uc?id=1qhUFGuH0yvXpkP_UOslDovaCn4dSaKZS&export=download",
-      "format": "ZIP",
-      "date": 1796152963829
-    },
-    {
       "title": "JILL_VALENTINE_RESIDENT_28112026_201951",
       "category": "COMPRAS EXCLUSIVAS",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1L1qSukQSCYOHvDeKcAjVl1rPfkxyeAOH",
@@ -455,6 +175,30 @@
       "link": "https://drive.google.com/uc?id=1f61lnZqlOB4l46ehLSrUPb-j38Xb93H6&export=download",
       "format": "3MF",
       "date": 1789570744584
+    },
+    {
+      "title": "Two Face",
+      "category": "EXCLUSIVO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1D9y7NY5lGMPzLuq4ihBB_cEVUSAuaDkG",
+      "link": "https://drive.google.com/uc?id=1a0eenraLzsUGj3eRVADppMQjeLdVBVf5&export=download",
+      "format": "ZIP",
+      "date": 1796156431063
+    },
+    {
+      "title": "Deadshot",
+      "category": "EXCLUSIVO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=15dIUqJN7VPWZ2kFcxTEEYorusYgqf6OF",
+      "link": "https://drive.google.com/uc?id=1TELL12Dpky8UgfwqgZdx5j0ogWa788wu&export=download",
+      "format": "ZIP",
+      "date": 1796151331408
+    },
+    {
+      "title": "The Penguin",
+      "category": "EXCLUSIVO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11_DCh1JHerRFTBhMVI1ibbXMObDrZEbp",
+      "link": "https://drive.google.com/uc?id=1mQTdNapBojAYDU6CNVcPT0r-p6D58OCj&export=download",
+      "format": "ZIP",
+      "date": 1796151688337
     },
     {
       "title": "JOKER",
@@ -4145,6 +3889,14 @@
       "date": 1788973024234
     },
     {
+      "title": "Big Smoke Multipart No-AMS",
+      "category": "PERSONAGENS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Vg_4VCQGAbFFEQhUvToY0JqD5t3D7D4t",
+      "link": "https://drive.google.com/uc?id=12J40JkwyaNdsD6ID8upNHmf_3sbF8dNo&export=download",
+      "format": "ZIP",
+      "date": 1796156436418
+    },
+    {
       "title": "Daryl-Temporada 1 de The Walking Dead",
       "category": "PERSONAGENS",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1NGPylu_mWMtjhebLK7L0NcUKd23Sryry",
@@ -7719,6 +7471,142 @@
       "link": "https://drive.google.com/uc?id=1G6TIB4zoNjaX1xMTr8Zau5Hv092sXbN7&export=download",
       "format": "ZIP",
       "date": 1788281022391
+    },
+    {
+      "title": "Silent Hill Nurse",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1aeoKryDOucDJenTEK1vCFA44g8t7ArhF",
+      "link": "https://drive.google.com/uc?id=1q4DAn2qHBPp7Zr-ECEw0LZXOh6tGbbQ0&export=download",
+      "format": "ZIP",
+      "date": 1796153221969
+    },
+    {
+      "title": "Penny Wise Girl",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1NsF5rTVNQc8pd5TflDKkAIRQHWkccbj-",
+      "link": "https://drive.google.com/uc?id=10quUerGvUrq4PWyE3WlQkUB56pXgMnPH&export=download",
+      "format": "ZIP",
+      "date": 1796153202924
+    },
+    {
+      "title": "Penny Wise",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1vrUs4FeKJFp2LylvMEllCb43IeF5q-nT",
+      "link": "https://drive.google.com/uc?id=1xy_MIgLRBQi4Z6aG_tlhWeIjLT-8NOBz&export=download",
+      "format": "ZIP",
+      "date": 1796153297279
+    },
+    {
+      "title": "Minion Frankenstein",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jclV70DB7r_8bwywNuq6U4bzVuldGxWG",
+      "link": "https://drive.google.com/uc?id=1XW0u2IJ4dtlvZA3e8z4enupOlrvraVSQ&export=download",
+      "format": "ZIP",
+      "date": 1796153320886
+    },
+    {
+      "title": "AnnaBella mix Betty Boop",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1TF4rQrm0LsFkzhO9D-G2t4PXI7kB1FGS",
+      "link": "https://drive.google.com/uc?id=1JeKaWJ-l8P4JtZ7xX73yf5VcdFYN9ryx&export=download",
+      "format": "ZIP",
+      "date": 1796153371446
+    },
+    {
+      "title": "Frankenstein",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Aum-4Nb_3w4FjUS5W_pgypj3BJxYc8F3",
+      "link": "https://drive.google.com/uc?id=1Qak-lLc5Sw-Ioq51cEyTQXzPT3OZXB-T&export=download",
+      "format": "3MF",
+      "date": 1790773132813
+    },
+    {
+      "title": "Cat Women _ Urban Vibes",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=12mrwHhOmdrjoAYeigHBZ61qi3V_YeFEe",
+      "link": "https://drive.google.com/uc?id=1YBWALdmaUU3sHVoPxz_VRSe07C8hmu1U&export=download",
+      "format": "ZIP",
+      "date": 1796150482423
+    },
+    {
+      "title": "Wonder Woman - Amazon Warrior Edition",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1RVAgVbwA_B_ALLHS3UlH2iyS5p6KM1Kv",
+      "link": "https://drive.google.com/uc?id=1pYjB9z5FHcKtlOB6XvIeovHyT_sR-ZCL&export=download",
+      "format": "ZIP",
+      "date": 1796150942333
+    },
+    {
+      "title": "Spider Man Basket",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1QdCJ4SB-iD39aUhibpzvI8-o7vPgOmot",
+      "link": "https://drive.google.com/uc?id=1mAj-gPdCQ7C7kVJQCWDtoxJ5QMglu8Na&export=download",
+      "format": "ZIP",
+      "date": 1796151030990
+    },
+    {
+      "title": "Grinch HipHop",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11fwOqi2ZQt4ngN8xzriomgqmhiPP4YnW",
+      "link": "https://drive.google.com/uc?id=1IU7S1w5CpxVzqIbkaNtTjy3hmOrOe33K&export=download",
+      "format": "ZIP",
+      "date": 1796152058938
+    },
+    {
+      "title": "Ghostface Slasher",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11KR85MPX_GDGPJN4ikd0h_qo4ksRtBac",
+      "link": "https://drive.google.com/uc?id=15hmks9cmao6UhF1Srfh39UcVi8k3vQFe&export=download",
+      "format": "3MF",
+      "date": 1796151712164
+    },
+    {
+      "title": "MAESTRO HULK MULTIPART NO AMS",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mDRnLOUKw3zVAim55ktY80OIVQbfTZMV",
+      "link": "https://drive.google.com/uc?id=1swPABhCu2dhz4WyCtunZaulxRg-VtE7c&export=download",
+      "format": "ZIP",
+      "date": 1796151754016
+    },
+    {
+      "title": "YELENA BELOVA Multipart No-AMS",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=17kuBQuKY0Ay0lTfvBwqFjTeYFJ3vao4h",
+      "link": "https://drive.google.com/uc?id=1AClhlfjSZgShX5W8HZ6IaJRG0cl-hASq&export=download",
+      "format": "ZIP",
+      "date": 1796152138045
+    },
+    {
+      "title": "Flexi Factory Viking",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1i3LK5jMjj-1EPMz7MEj8VTRbyKKO6DRC",
+      "link": "https://drive.google.com/uc?id=17Cu6nYL8O7Nspdrx7FJQ_dKlwOgpZDaK&export=download",
+      "format": "ZIP",
+      "date": 1796151960713
+    },
+    {
+      "title": "Doctor Doom",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rqzbNFKXexWdsObWJQJzPOw76klDMKN4",
+      "link": "https://drive.google.com/uc?id=1uxnKpcyXx2nN1UVclOOCZoKtzDlJIhAq&export=download",
+      "format": "ZIP",
+      "date": 1796152010187
+    },
+    {
+      "title": "Ganondorf Corrigido",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-Wqeezw5VnPAJab2GBpKm9hdG3qEujv1",
+      "link": "https://drive.google.com/uc?id=1Xn_Dlxw5K5hk_fZa2e-0MuVg9MC4plAM&export=download",
+      "format": "ZIP",
+      "date": 1796152267019
+    },
+    {
+      "title": "Thanos Flexi Mini",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=19mz0n5ZU1ypPcc4CdZjp0rP_8riljnbw",
+      "link": "https://drive.google.com/uc?id=1n5PiJSfws0WGZsF4dmzUtVKeOK130cFb&export=download",
+      "format": "ZIP",
+      "date": 1796152499547
     },
     {
       "title": "Boneco Funko do Thanos",
@@ -11809,14 +11697,6 @@
       "date": 1791720855326
     },
     {
-      "title": "Frankenstein",
-      "category": "ACTION FIGURE",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Aum-4Nb_3w4FjUS5W_pgypj3BJxYc8F3",
-      "link": "https://drive.google.com/uc?id=1Qak-lLc5Sw-Ioq51cEyTQXzPT3OZXB-T&export=download",
-      "format": "3MF",
-      "date": 1790773132813
-    },
-    {
       "title": "2025_09_24_Speedster_Labubu_–_3D_Printable_Figure_Parody_Fan_Art",
       "category": "ACTION FIGURE",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1-7Xw5MR2wqPGohnUm0T4CzdTOaYDstQ_",
@@ -14937,20 +14817,20 @@
       "date": 1788963069364
     },
     {
-      "title": "Hylian Display Stand Zelda Cosplay Prop Kit",
-      "category": "ACTION FIGURE",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-w-p8GTLs9tx_-ar1jDwPVpqpkyxuAea",
-      "link": "https://drive.google.com/uc?id=1S0Ghi0PIXRxL-CdHvnC-OcxzZy_XOTBa&export=download",
-      "format": "ZIP",
-      "date": 1788963091370
-    },
-    {
       "title": "Scrooge McDuck – The Drip McDuck – Urban Vibes",
       "category": "ACTION FIGURE",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=11vgaMiMz9olgLwDbrc4eaDoZ_omKDCmc",
       "link": "https://drive.google.com/uc?id=1oDlaWey32uMHh98RsYnnWrT7E-Kd8dU1&export=download",
       "format": "ZIP",
       "date": 1788963103240
+    },
+    {
+      "title": "Hylian Display Stand Zelda Cosplay Prop Kit",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-w-p8GTLs9tx_-ar1jDwPVpqpkyxuAea",
+      "link": "https://drive.google.com/uc?id=1S0Ghi0PIXRxL-CdHvnC-OcxzZy_XOTBa&export=download",
+      "format": "ZIP",
+      "date": 1788963091370
     },
     {
       "title": "Predator Fan art (no ams-multiparts)",
@@ -17015,6 +16895,38 @@
       "link": "https://drive.google.com/uc?id=1ZwkAV35I9_Z7l7JL-21ZtjRJ1s3T7cmQ&export=download",
       "format": "ZIP",
       "date": 1788281666384
+    },
+    {
+      "title": "Oogie Boogie Peaky",
+      "category": "PEAKY BLINDERS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1HeDrmg5F-DY06aACzeHbnPGiN8Kv5wuc",
+      "link": "https://drive.google.com/uc?id=1RhRPw85VUmFbFTzSR4Mqkr1kEvsJQRZG&export=download",
+      "format": "ZIP",
+      "date": 1796153272118
+    },
+    {
+      "title": "Mario Peaky Blinders",
+      "category": "PEAKY BLINDERS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=15jNVFUhHeaZHzh7TRJp5tYx1-l3V-pih",
+      "link": "https://drive.google.com/uc?id=1h1pfB0bsgxEef_4o3YyycPwrf81uDAMj&export=download",
+      "format": "ZIP",
+      "date": 1796153346421
+    },
+    {
+      "title": "Lola Peaky Blinders",
+      "category": "PEAKY BLINDERS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1hyzk4LUS5MOeogKcqbnBZkd9X6rMf9yD",
+      "link": "https://drive.google.com/uc?id=1F-GDHxR_yHPnIsk8doPF8JAmDkH8vXJn&export=download",
+      "format": "ZIP",
+      "date": 1796153398664
+    },
+    {
+      "title": "Bug Bunny Pearky",
+      "category": "PEAKY BLINDERS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xGNEcrJkZccoyKY4osFcr1sLnrl_ADzm",
+      "link": "https://drive.google.com/uc?id=1dPSz_uwDvo6SlVObBPb6chza4oMX6Dwr&export=download",
+      "format": "ZIP",
+      "date": 1796151382493
     },
     {
       "title": "Bart Simpson Peaky Blinders",
@@ -19145,6 +19057,14 @@
       "date": 1788284646182
     },
     {
+      "title": "STORM X-MEN 97",
+      "category": "X MEN",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1da_Xz8ifEfA18JJej7htMP-McLcsMs6w",
+      "link": "https://drive.google.com/uc?id=1OmThvogD45882jQ2MNpHr6XMY4CEA4iz&export=download",
+      "format": "ZIP",
+      "date": 1796153062570
+    },
+    {
       "title": "marvel-vs-capcom-bengus-style-wolverine",
       "category": "X MEN",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1M1boMpVC5zGwE7JV9cH5Ia8JMO29yueP",
@@ -20145,6 +20065,14 @@
       "date": 1788286504347
     },
     {
+      "title": "Jiraiya sage version",
+      "category": "NARUTO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1P9GUkFCyT9ocK8RJGA7V4KA2fpU_X9JD",
+      "link": "https://drive.google.com/uc?id=1driEBGUedo0RNyehVECqBVqKCq5jqjtL&export=download",
+      "format": "3MF",
+      "date": 1796152170889
+    },
+    {
       "title": "sem-amsuchiha-sasuke-stl3dbr",
       "category": "NARUTO",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1ezsR9Qnz-ya2zi-wWirSo-UvJqNV41B8",
@@ -20503,6 +20431,14 @@
       "link": "https://drive.google.com/uc?id=1DXBEvBYAJsfbPKtnW4RBVOmDZ2ivoVXG&export=download",
       "format": "3MF",
       "date": 1788286463309
+    },
+    {
+      "title": "Mario LeatherFace",
+      "category": "MARIO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1L1C2xzE3ntAoVvxwMpY5uIt3SOXK8BCV",
+      "link": "https://drive.google.com/uc?id=1TVUteLz-bswrsuYyACsXHDoSI-uGidV5&export=download",
+      "format": "ZIP",
+      "date": 1796150420946
     },
     {
       "title": "Mario The Witcher 25cm",
@@ -21343,6 +21279,54 @@
       "link": "https://drive.google.com/uc?id=1Bp1o_EO4W4D7As4FsC2ZpgOBi9qsv22L&export=download",
       "format": "RAR",
       "date": 1788286117109
+    },
+    {
+      "title": "Tarmania Dracula",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1oeuE6JyD9E4uMu2kSbtKEx78A48lctsK",
+      "link": "https://drive.google.com/uc?id=1y2wwCboZ8VO81D-RUwZX7auMgCzXDG5q&export=download",
+      "format": "ZIP",
+      "date": 1796153092039
+    },
+    {
+      "title": "Daffy Krueger",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Yylh-Rcz4yZlupeEHwq4j1pNFAhkLkyp",
+      "link": "https://drive.google.com/uc?id=1d3ojjV-L_meNrD6PqSylKpY_DSIaLfwD&export=download",
+      "format": "ZIP",
+      "date": 1796150532138
+    },
+    {
+      "title": "TAZ THE TASMANIAN DEVIL URBAN — CHRISTMAS EDITION",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1CPA5BVlb6Kz-UNFMkRUaDMdv6H20ASnQ",
+      "link": "https://drive.google.com/uc?id=1sq-rsTERsOrQu33G5Jj5OVvLT4IiZi4c&export=download",
+      "format": "ZIP",
+      "date": 1796151530847
+    },
+    {
+      "title": "Western Cowboy Wile E. Coyote",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1GknHui2X3ADanR-M1T4OhRLNPtqIUKnV",
+      "link": "https://drive.google.com/uc?id=1TViYWw4DOVQ7Ofk2IpEFTnrVV_cwc-Ua&export=download",
+      "format": "3MF",
+      "date": 1796152082488
+    },
+    {
+      "title": "GOOFY URBAN — GRAFFITI EDITION",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1d2ZN-1GShVerInCvNCcv8DOhmISTQ6QR",
+      "link": "https://drive.google.com/uc?id=1n9h1XxqsPKA-ErOmErua6wQZEVcEgGLX&export=download",
+      "format": "ZIP",
+      "date": 1796152749633
+    },
+    {
+      "title": "SPIKE BULLDOG URBAN — GRAFFITI EDITION",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Nez56nDu3sobx34maxxXxKGLpVqAgkpf",
+      "link": "https://drive.google.com/uc?id=1qhUFGuH0yvXpkP_UOslDovaCn4dSaKZS&export=download",
+      "format": "ZIP",
+      "date": 1796152963829
     },
     {
       "title": "BUGS WOLVERINE 25CM",
@@ -22399,6 +22383,14 @@
       "link": "https://drive.google.com/uc?id=12fN2SLGqZ11DyrI36IzLC9PB7hhFETJK&export=download",
       "format": "ZIP",
       "date": 1788285263556
+    },
+    {
+      "title": "Piccolo 40 cm",
+      "category": "GOKU",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1sQaD9UsQLtEiAIzTQB8uM4LXX5CwlEMe",
+      "link": "https://drive.google.com/uc?id=1LIot515BdOfnzXKbslRu52Gf4OuFOvSP&export=download",
+      "format": "ZIP",
+      "date": 1796152363403
     },
     {
       "title": "Dragon Ball Z - Cell",
