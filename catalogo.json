@@ -1,6 +1,70 @@
 {
   "catalog": [
     {
+      "title": "Tarmania Dracula",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1oeuE6JyD9E4uMu2kSbtKEx78A48lctsK",
+      "link": "https://drive.google.com/uc?id=1y2wwCboZ8VO81D-RUwZX7auMgCzXDG5q&export=download",
+      "format": "ZIP",
+      "date": 1796153092039
+    },
+    {
+      "title": "Silent Hill Nurse",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1aeoKryDOucDJenTEK1vCFA44g8t7ArhF",
+      "link": "https://drive.google.com/uc?id=1q4DAn2qHBPp7Zr-ECEw0LZXOh6tGbbQ0&export=download",
+      "format": "ZIP",
+      "date": 1796153221969
+    },
+    {
+      "title": "Penny Wise Girl",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1NsF5rTVNQc8pd5TflDKkAIRQHWkccbj-",
+      "link": "https://drive.google.com/uc?id=10quUerGvUrq4PWyE3WlQkUB56pXgMnPH&export=download",
+      "format": "ZIP",
+      "date": 1796153202924
+    },
+    {
+      "title": "Penny Wise",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1vrUs4FeKJFp2LylvMEllCb43IeF5q-nT",
+      "link": "https://drive.google.com/uc?id=1xy_MIgLRBQi4Z6aG_tlhWeIjLT-8NOBz&export=download",
+      "format": "ZIP",
+      "date": 1796153297279
+    },
+    {
+      "title": "Oogie Boogie Peaky",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1HeDrmg5F-DY06aACzeHbnPGiN8Kv5wuc",
+      "link": "https://drive.google.com/uc?id=1RhRPw85VUmFbFTzSR4Mqkr1kEvsJQRZG&export=download",
+      "format": "ZIP",
+      "date": 1796153272118
+    },
+    {
+      "title": "Minion Frankenstein",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jclV70DB7r_8bwywNuq6U4bzVuldGxWG",
+      "link": "https://drive.google.com/uc?id=1XW0u2IJ4dtlvZA3e8z4enupOlrvraVSQ&export=download",
+      "format": "ZIP",
+      "date": 1796153320886
+    },
+    {
+      "title": "Mario Peaky Blinders",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=15jNVFUhHeaZHzh7TRJp5tYx1-l3V-pih",
+      "link": "https://drive.google.com/uc?id=1h1pfB0bsgxEef_4o3YyycPwrf81uDAMj&export=download",
+      "format": "ZIP",
+      "date": 1796153346421
+    },
+    {
+      "title": "AnnaBella mix Betty Boop",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1TF4rQrm0LsFkzhO9D-G2t4PXI7kB1FGS",
+      "link": "https://drive.google.com/uc?id=1JeKaWJ-l8P4JtZ7xX73yf5VcdFYN9ryx&export=download",
+      "format": "ZIP",
+      "date": 1796153371446
+    },
+    {
       "title": "Mario LeatherFace",
       "category": "Pasta sem nome",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1L1C2xzE3ntAoVvxwMpY5uIt3SOXK8BCV",
@@ -177,12 +241,28 @@
       "date": 1796152363403
     },
     {
+      "title": "STORM X-MEN 97",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1da_Xz8ifEfA18JJej7htMP-McLcsMs6w",
+      "link": "https://drive.google.com/uc?id=1OmThvogD45882jQ2MNpHr6XMY4CEA4iz&export=download",
+      "format": "ZIP",
+      "date": 1796153062570
+    },
+    {
       "title": "GOOFY URBAN — GRAFFITI EDITION",
       "category": "Pasta sem nome",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1d2ZN-1GShVerInCvNCcv8DOhmISTQ6QR",
       "link": "https://drive.google.com/uc?id=1n9h1XxqsPKA-ErOmErua6wQZEVcEgGLX&export=download",
       "format": "ZIP",
       "date": 1796152749633
+    },
+    {
+      "title": "SPIKE BULLDOG URBAN — GRAFFITI EDITION",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Nez56nDu3sobx34maxxXxKGLpVqAgkpf",
+      "link": "https://drive.google.com/uc?id=1qhUFGuH0yvXpkP_UOslDovaCn4dSaKZS&export=download",
+      "format": "ZIP",
+      "date": 1796152963829
     },
     {
       "title": "JILL_VALENTINE_RESIDENT_28112026_201951",
