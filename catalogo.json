@@ -185,6 +185,14 @@
       "date": 1789570744584
     },
     {
+      "title": "Catwoman",
+      "category": "EXCLUSIVO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1yEHMZL25jCCJjLHTCyEgluNqSxeErDS4",
+      "link": "https://drive.google.com/uc?id=196QslMMA6N2EMzhUWjoSk0UMHQ0HBPwn&export=download",
+      "format": "ZIP",
+      "date": 1796312297153
+    },
+    {
       "title": "Two Face",
       "category": "EXCLUSIVO",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1D9y7NY5lGMPzLuq4ihBB_cEVUSAuaDkG",
@@ -7631,6 +7639,30 @@
       "link": "https://drive.google.com/uc?id=1G6TIB4zoNjaX1xMTr8Zau5Hv092sXbN7&export=download",
       "format": "ZIP",
       "date": 1788281022391
+    },
+    {
+      "title": "DR.DOOM",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1UhyXXw3Ti2JqOVbkLXiYgTCey_-TD2nH",
+      "link": "https://drive.google.com/uc?id=1SfwCSnvS-67xaeXqzt0DE6nkXep5M4bG&export=download",
+      "format": "ZIP",
+      "date": 1796312207174
+    },
+    {
+      "title": "Mecha Feraligatr",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1BK6BmSWeUb5uJemO3KldyLpuSu7eqSYp",
+      "link": "https://drive.google.com/uc?id=1gLOnwq9zrPzgN7rQazk0AK42e55Lid9N&export=download",
+      "format": "ZIP",
+      "date": 1796312211276
+    },
+    {
+      "title": "Mecha Blaziken",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=13IyNj8u9o4ULR4SKIa7hirDp8EZuWpRN",
+      "link": "https://drive.google.com/uc?id=1VSUTHBX9iHznmnng13433Vga9Gkgo5Mx&export=download",
+      "format": "ZIP",
+      "date": 1796312226086
     },
     {
       "title": "gta-m-stl3dbr",
