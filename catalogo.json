@@ -1,6 +1,14 @@
 {
   "catalog": [
     {
+      "title": "SpiderCat",
+      "category": "Pasta sem nome",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1AgqdF3RzdyNn78z3Xt8-wmZX9HGtq_z3",
+      "link": "https://drive.google.com/uc?id=1LNhyZEL64Yq7QNLNkQv0f7uNIJuleyM2&export=download",
+      "format": "ZIP",
+      "date": 1796384360191
+    },
+    {
       "title": "GIMLI_LOTR_02122026_104316",
       "category": "COMPRAS EXCLUSIVAS",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1q-P4p-1H-X0eXnEdwnyUN62njMfD0hS-",
