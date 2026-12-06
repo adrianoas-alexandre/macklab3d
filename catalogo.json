@@ -1,6 +1,1070 @@
 {
   "catalog": [
     {
+      "title": "Vegeta Vasco",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1gV2R85WN1Dfx7V6VQi70RYjsnsOG3lXw",
+      "link": "https://drive.google.com/uc?id=1yGq4cE7L13LJGmvmLQ9iOO1jz2k14REc&export=download",
+      "format": "3MF",
+      "date": 1796594948710
+    },
+    {
+      "title": "Vegeta Palmeiras",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1PjFvipwy-IvfhyIRTAXB85fXiPD5RJQb",
+      "link": "https://drive.google.com/uc?id=1M-1iD3KVI5WyzH_o0OUEEbNdbKi4oQjV&export=download",
+      "format": "3MF",
+      "date": 1796594933929
+    },
+    {
+      "title": "Goku Palmeiras e Flamengo",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1ITwaIPEvfAiUp9slMdtQqJq380OQlyBz",
+      "link": "https://drive.google.com/uc?id=13v_wgtCiiHn95TZqBQ7kXNaCb37BWcGg&export=download",
+      "format": "ZIP",
+      "date": 1796594968867
+    },
+    {
+      "title": "Goku Vasco",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1kSLhcFO_S_llUJDlqD-UrcQwPGmvK3O8",
+      "link": "https://drive.google.com/uc?id=1CwrtEjqOEeCmh4W8bTfZDze9IuDYc3ni&export=download",
+      "format": "3MF",
+      "date": 1796594978071
+    },
+    {
+      "title": "Majin Buu Window",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Ar_f7woA4n2cs1fDBjyWoHRWvZDiJmxk",
+      "link": "https://drive.google.com/uc?id=1M4TZqmfH_nrL6NAJF_oj7MdZ-dm4ugC6&export=download",
+      "format": "ZIP",
+      "date": 1796568643335
+    },
+    {
+      "title": "broly-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xXCKt1RmUjlAn2DIHXHE_41-NtjGmU5n",
+      "link": "https://drive.google.com/uc?id=17q8O9lD9pm1PpbTJcLfYhFJie3Y0Q1Gg&export=download",
+      "format": "3MF",
+      "date": 1796568735851
+    },
+    {
+      "title": "gohan-no-ams-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1hNTbIkb92L0NirLpBpvKwLD46n8C-Wi7",
+      "link": "https://drive.google.com/uc?id=1jO5uJwoimDV6Bv1jrV1cAsIT7C8gVZno&export=download",
+      "format": "3MF",
+      "date": 1796568761046
+    },
+    {
+      "title": "goku-no-ams-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1zw6tG9X8UXorrgS1ChPrCqTxAke0FRHF",
+      "link": "https://drive.google.com/uc?id=1bphwXnUMtXaNrGdBmH4Ejg4PVQCA4Ry3&export=download",
+      "format": "ZIP",
+      "date": 1796568607398
+    },
+    {
+      "title": "Vegeta Super Saiyajin",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1RyzP8Q8QBd_XwvhSbqpWdxWJPTkTmRJh",
+      "link": "https://drive.google.com/uc?id=1rdt1A3blZTby36yLdVYWky6CrQHP8-Qm&export=download",
+      "format": "3MF",
+      "date": 1794789468345
+    },
+    {
+      "title": "Piccolo 40 cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1sQaD9UsQLtEiAIzTQB8uM4LXX5CwlEMe",
+      "link": "https://drive.google.com/uc?id=1LIot515BdOfnzXKbslRu52Gf4OuFOvSP&export=download",
+      "format": "ZIP",
+      "date": 1796152363403
+    },
+    {
+      "title": "Dragon Ball Z - Cell",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1G2J1dtGy7ctPIpskVRdyrrbRcAZJkj19",
+      "link": "https://drive.google.com/uc?id=1pm7yiXhkRXY3QOggCv_IGOzIZ4tgzYVQ&export=download",
+      "format": "ZIP",
+      "date": 1795914668407
+    },
+    {
+      "title": "Dragon Ball Z - Frieza",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1N4n_nN8BaqeLlKyWVVvBWRwTamn14arL",
+      "link": "https://drive.google.com/uc?id=1W57_IZMLdsjEamFx93qNK8JOwf-alaeS&export=download",
+      "format": "ZIP",
+      "date": 1795914657635
+    },
+    {
+      "title": "Dragon Ball Z - Krillin",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1R-xGcHvYwdeuTNd9YHM2FessaDuxG022",
+      "link": "https://drive.google.com/uc?id=1mM3P43EsyE9w4bKMU3Sp1OD7S-ecQWUT&export=download",
+      "format": "ZIP",
+      "date": 1795914691259
+    },
+    {
+      "title": "Dragon Ball Super - TOPPO 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xwNf6yfc2jkfvL9GFul0uXnx_4zG1_sF",
+      "link": "https://drive.google.com/uc?id=19ZUxOsqs-HeUqJHf_dtYcWcKn20MGlI8&export=download",
+      "format": "3MF",
+      "date": 1795914664772
+    },
+    {
+      "title": "Dragon Ball Z - Majin Buu",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-1EXu6TyEin7XL37pFAeHRv4QiHk2sJ7",
+      "link": "https://drive.google.com/uc?id=1KVRCuVrRd8QpvdmD_lmWgj_XYl4f5Qj9&export=download",
+      "format": "ZIP",
+      "date": 1795914671714
+    },
+    {
+      "title": "Dragon Ball Z - Piccolo",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1PyqBgcas0ru70j0DPYPfVlKL0Knb-YeJ",
+      "link": "https://drive.google.com/uc?id=1jF9hSUAfdQdbkFfF50go5ZJ95d7OcPx0&export=download",
+      "format": "3MF",
+      "date": 1788284785466
+    },
+    {
+      "title": "Dragon Ball Z - Vegeta",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=19DVztTwed5pLaADvaAZuis3_oFbv109F",
+      "link": "https://drive.google.com/uc?id=1Nn2qZuU2NRRXqpJRdlUzbI_HbmLsclf6&export=download",
+      "format": "3MF",
+      "date": 1788284823096
+    },
+    {
+      "title": "Dragon Ball - Grande Saiyaman - Son Gohan",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1A7fF48ldMiO6taP2_VV1QZprawD7mFd7",
+      "link": "https://drive.google.com/uc?id=1h2rjAlhrDInHglgUtyTrkcczeNUfWOzm&export=download",
+      "format": "3MF",
+      "date": 1795914732251
+    },
+    {
+      "title": "Dragon Ball - Super Saiyan Blue Gogeta",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1nNUs4yrjvHpGD_-XhfSVD1hXeRuRKzDi",
+      "link": "https://drive.google.com/uc?id=1VkFHoCf9mBOA9RLipfEi7tzpD9k7DmPD&export=download",
+      "format": "ZIP",
+      "date": 1795914652741
+    },
+    {
+      "title": "Dragon Ball - Baby GT 30cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1EV9QjOEYGnYPV4Q--bQhPJLBxof_kWXo",
+      "link": "https://drive.google.com/uc?id=1GSbdwEmXaHAwYpGV91-Z7EWhkIF6QUIU&export=download",
+      "format": "3MF",
+      "date": 1795914724123
+    },
+    {
+      "title": "Dragon Ball - Paikuhan 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1N5VNx2_B6tTeW6Xu2Cst-tAnr8jDJZV9",
+      "link": "https://drive.google.com/uc?id=1wn5vWZh6n0vvwtrxHzdXbxoBcY9cJxQE&export=download",
+      "format": "3MF",
+      "date": 1795914735524
+    },
+    {
+      "title": "Dragon Ball - SUPER BUU MAJIN BUU-GOHAN 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Ohh-lKo3TjyWivW8v9OgsrPcMkl-BvUl",
+      "link": "https://drive.google.com/uc?id=1aCCKsFHWbYnFUd1ImnLF2mRnZP5FDWWk&export=download",
+      "format": "3MF",
+      "date": 1795914739154
+    },
+    {
+      "title": "Goku Ultra Instinct Bambu_stls",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=19FH7Q98ym2UxQmTJNeIrwo8eiifs8aWw",
+      "link": "https://drive.google.com/uc?id=10hTFlgfzdzA6odfSUXB2GhG7WtKB7OgH&export=download",
+      "format": "ZIP",
+      "date": 1795914678826
+    },
+    {
+      "title": "Dragon Ball Z - Androide 17",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=16vnitCf8u43VnN-V66f5HDLzlVTYhmVs",
+      "link": "https://drive.google.com/uc?id=1hXbtKwYk9kfG7oZ4YvhTSdFSk92uLcc2&export=download",
+      "format": "3MF",
+      "date": 1795914660782
+    },
+    {
+      "title": "Mini Goku Sentado",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1eM7gIwiRJNCXNqyalSfrQoJTrp8kx1MJ",
+      "link": "https://drive.google.com/uc?id=1rR684YN9Tvr8GQa-4dRb4oiXn2cKMW5k&export=download",
+      "format": "ZIP",
+      "date": 1795914710892
+    },
+    {
+      "title": "Mini Piccolo Sentado",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=14jY7zqCHI7fm4c9x2Usb8yrpqQ8m2kCj",
+      "link": "https://drive.google.com/uc?id=1VDYHvc09_B8bOXs5Yp1SdTzsDbMW5TLm&export=download",
+      "format": "ZIP",
+      "date": 1795914695840
+    },
+    {
+      "title": "Mini Vegeta Sentado",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1v5QjMl9zyXDKEoZYdxrCR-3swuvOBLtU",
+      "link": "https://drive.google.com/uc?id=161hGndCY_Gf_pmS2nqpQcG09JdcbHoOv&export=download",
+      "format": "ZIP",
+      "date": 1795914716776
+    },
+    {
+      "title": "Templo do Olho de Sanshi 19cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1VLRXy-ZYdl3Ba1cpgKvMKFEhY_h8uw7A",
+      "link": "https://drive.google.com/uc?id=14x4BSHhYEaSk-3Ut2-aCwSQjhtNlREX2&export=download",
+      "format": "3MF",
+      "date": 1795914720235
+    },
+    {
+      "title": "BABY VEGETA Multipart No-AMS Low Poly",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1uXN8yv-T667QkZQsIslpEXKVwERUnfVb",
+      "link": "https://drive.google.com/uc?id=1ufVxHvgbeAHEOEiconaj3rMuS6W9-4C8&export=download",
+      "format": "ZIP",
+      "date": 1795914704832
+    },
+    {
+      "title": "pan-dragon-ball-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1s7AZ4Ur4F3hRlDRqAFdeEUAw8k5nq1P1",
+      "link": "https://drive.google.com/uc?id=14YGlEtb8aWZvJPNDoSpKF4m8U6muyIuS&export=download",
+      "format": "3MF",
+      "date": 1795437150958
+    },
+    {
+      "title": "Goku SSJ4 Azu 30cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-WXFXpvKtabeY6ig1Dh7fDssJ-_4JzrX",
+      "link": "https://drive.google.com/uc?id=1OTL-4UDEblgGzbFE4NYWigyWqyV1q3vP&export=download",
+      "format": "3MF",
+      "date": 1792766228409
+    },
+    {
+      "title": "Bardock Multipart No-AMS",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=118mqvrTkmBb_G8Y0lxVk2ruGTOnmbD5T",
+      "link": "https://drive.google.com/uc?id=1E0fnsG0rrR9RhJc7cQ8yTGlNWNFqMUnA&export=download",
+      "format": "ZIP",
+      "date": 1794781796876
+    },
+    {
+      "title": "future_gohan_fan_art_no_ams_multiparts_3mf_dragon_b20261103_1_s5uy4p",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1_bavUge5Dk2tPiI59UII-0UasubSiG9v",
+      "link": "https://drive.google.com/uc?id=11BZ5zWR2IsfQfke54ToLnbFXT-T2SIV2&export=download",
+      "format": "ZIP",
+      "date": 1794769320287
+    },
+    {
+      "title": "Gohan Piccolo Outfit Multipart No-AMS",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jET673R6393je4_mFC5NRT022f4lJ7Pn",
+      "link": "https://drive.google.com/uc?id=1D-2-UxWpn3Q9yw06QWyr2EaqS-WYlWos&export=download",
+      "format": "ZIP",
+      "date": 1794769328839
+    },
+    {
+      "title": "Broly Multipart No-AMS",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1HrWc98X_F6gZDzYlxk4vftnzqJkA64mi",
+      "link": "https://drive.google.com/uc?id=1_-9eCN5ZQCQd9nvucbmxvNgHVddCmrpZ&export=download",
+      "format": "ZIP",
+      "date": 1794769308953
+    },
+    {
+      "title": "Flexi Town Super Buu",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1FD5V7zh3QHMOwgbMAyQ6axPHoAx6r718",
+      "link": "https://drive.google.com/uc?id=1PeQiYsr0W9sSEZeKkXdBwIELlz9TO0f1&export=download",
+      "format": "3MF",
+      "date": 1794769333665
+    },
+    {
+      "title": "wukong拆件+",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MLtssQNvtlHw3EFMMpYOHsl_AZxgaNO3",
+      "link": "https://drive.google.com/uc?id=1iN3F1sLhAvspTy_d0omnDkexXUCVnjBK&export=download",
+      "format": "3MF",
+      "date": 1794259626371
+    },
+    {
+      "title": "Dragon Ball - Jiren 28cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1oLhhFuqmzwQHveBG-r96NPeEPGm9kh4v",
+      "link": "https://drive.google.com/uc?id=1jMQlojqcq5_Z1FfZy5owfa5H8dIJqqNV&export=download",
+      "format": "ZIP",
+      "date": 1794186991160
+    },
+    {
+      "title": "Dragon Ball - Piccolo Daimao 21cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MFD7yGhocBNUg_E27FYaMpnEa-xQku5h",
+      "link": "https://drive.google.com/uc?id=1bcdRbEc-hAWIW2bdNzuaXlhkX18twSn0&export=download",
+      "format": "3MF",
+      "date": 1794187002252
+    },
+    {
+      "title": "Dragon Ball - Toppo 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1KlafKPzdVWFgX8m3ZFYb1yB4H-cARTt2",
+      "link": "https://drive.google.com/uc?id=1OCOSW-5zOsIb29azrintB2Vz15VSZWWg&export=download",
+      "format": "3MF",
+      "date": 1794187008824
+    },
+    {
+      "title": "50cm-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1lawH6l9AiGa57792ttxyT1iegGc9nF1K",
+      "link": "https://drive.google.com/uc?id=1Wst2haKnoOzNQ1FddnDc5LTCuPxubUgv&export=download",
+      "format": "3MF",
+      "date": 1794187351606
+    },
+    {
+      "title": "bulma-anime--figura-impressa-em-3d-de-multiplas-",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1zdJAYYJrk8ev7rVqN7IGThijT_Lpi6uo",
+      "link": "https://drive.google.com/uc?id=1L2PIRAdGbwBCpT3a-Nej_nkj97Ny74rZ&export=download",
+      "format": "3MF",
+      "date": 1794008962924
+    },
+    {
+      "title": "Dragon Ball - Freezer Black 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1GqEbbQ23sAgSkovx6XeXeyvrNE_LallP",
+      "link": "https://drive.google.com/uc?id=1jXZPmSMiQxT4exx2Wr5hYIfGmHOfONbV&export=download",
+      "format": "3MF",
+      "date": 1794009031715
+    },
+    {
+      "title": "Dragon Ball - Trunks do Futuro 22cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Pj7Povvf9BevePcLfUlneGF9jb4XZY3j",
+      "link": "https://drive.google.com/uc?id=1-QVTzJJHIQMYq8If65zBBBG-1GB79w3W&export=download",
+      "format": "3MF",
+      "date": 1794008867681
+    },
+    {
+      "title": "Dragon Ball - Pan 27cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1QDiUfMzI1XK4e_1N7f4ULbkJAvE4Bk10",
+      "link": "https://drive.google.com/uc?id=1ueCnf_58n80EOHQQEFKIjIEq0MIJZdZk&export=download",
+      "format": "3MF",
+      "date": 1794008905092
+    },
+    {
+      "title": "Dragon Ball - Gotenks 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1PQvoYZaUANBa-RxOHrQ87LywaxwizBrF",
+      "link": "https://drive.google.com/uc?id=1XRvvioua1H8VHngPterXERL8C1jYWSEM&export=download",
+      "format": "3MF",
+      "date": 1794009065723
+    },
+    {
+      "title": "chi-chi-uniforme-de-batalha-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1KFzneHcRtUcT-AZA4HOz3Db3hGDDMvLh",
+      "link": "https://drive.google.com/uc?id=12sgC8-quUySPveDahMEduKifTmoe8l4O&export=download",
+      "format": "3MF",
+      "date": 1793999351517
+    },
+    {
+      "title": "gohan-beast-fan-art-no-ams-multiparts-3mf-dragon",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=12RBJ_d4tG1sX2RzmikS9n78-cqtA8wO1",
+      "link": "https://drive.google.com/uc?id=1KCBsxmOj4ZJ0kC6YTE8Bmqkbu-0EsE0k&export=download",
+      "format": "ZIP",
+      "date": 1793900890593
+    },
+    {
+      "title": "LALALAND_Oozaru- Great Ape Vegeta",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=199Ltqsc5-vKAm4A1oNaI7gTaPeyzM23F",
+      "link": "https://drive.google.com/uc?id=1MSxeJQVzO9ybkGF_22R3GBf0HGIMimW4&export=download",
+      "format": "3MF",
+      "date": 1793915328941
+    },
+    {
+      "title": "Jiren_Anime_Figure_No_AMS_Multicolor_3D_Print",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1RyXqRwqOgauTE7FlWHAHgs2ZMqVmyi1e",
+      "link": "https://drive.google.com/uc?id=1qe5WDhe0yik8q7FbrQuCFiQVystlK6Yh&export=download",
+      "format": "3MF",
+      "date": 1793627932224
+    },
+    {
+      "title": "majin-buu-urban-multiparts-3mf20260205-1-s806d",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1L6w0XzHlHtTwXAtHYPi3tmoz5tC3K2nt",
+      "link": "https://drive.google.com/uc?id=1ImFdqp_qaF52UubcHVXPe__4R7yDbLs3&export=download",
+      "format": "ZIP",
+      "date": 1793629662538
+    },
+    {
+      "title": "Goku (Yardrat version) 36 cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1EqWPAdARLXsdtJGSLu3geN19C9yV6ZVC",
+      "link": "https://drive.google.com/uc?id=1ynDwfUlxYa2emH7qBg4RCZMzyoLe_kdC&export=download",
+      "format": "ZIP",
+      "date": 1793563319203
+    },
+    {
+      "title": "Whis",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cDtRUpruzoKqmR9QjrqmLoe97HRMF6VS",
+      "link": "https://drive.google.com/uc?id=1nDrH1-oZETPvykXUPjpQKLeREvGfEYUa&export=download",
+      "format": "ZIP",
+      "date": 1793378655007
+    },
+    {
+      "title": "Dragon Ball - Android 17 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xjRA5AWkSo9pIUqI18VEOa0lj_5Lmsza",
+      "link": "https://drive.google.com/uc?id=1SwKpDixy1YK8KZ8cZ1zNxXJbMS-GGS9-&export=download",
+      "format": "3MF",
+      "date": 1792955791186
+    },
+    {
+      "title": "Dragon Ball - Pequeno Goku 20cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=14jNKWIU3a9NbWJ6GGGeI0coKRPUbirX8",
+      "link": "https://drive.google.com/uc?id=1fXdZnODlQWJVdscDHKIDK7PKjAopbIdi&export=download",
+      "format": "3MF",
+      "date": 1792955794284
+    },
+    {
+      "title": "Dragon Ball - Vegeta SSJ4 (Daima) 56,5cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=12J8QXCfLp_cG4TLHGqUm1Zoo93Ff9CSs",
+      "link": "https://drive.google.com/uc?id=1tViwjdkzxizcvf0DWDdcAyAFOEmmE4ht&export=download",
+      "format": "3MF",
+      "date": 1792955802124
+    },
+    {
+      "title": "Dragon Ball -- Androide 18",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1K3coNisy649gIh7Z92GwDhz-8ukTUg9A",
+      "link": "https://drive.google.com/uc?id=10e8UxJeQPGQrVH62ZjvBU__FINChfVGT&export=download",
+      "format": "3MF",
+      "date": 1792955787205
+    },
+    {
+      "title": "Dragon Ball Z – Cooler 20cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1YZudhsPlBLmgBC6vGENAC3Hae8dMuB7t",
+      "link": "https://drive.google.com/uc?id=15BbsirpEbmL4ozEou2hjH6YZFXDMuS7s&export=download",
+      "format": "3MF",
+      "date": 1792955784179
+    },
+    {
+      "title": "@avante3d_Golden_Frieza_Knitted_Multipart",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=17wzZ5V0iKyAJcufqs0eJP6GvCqNfYazB",
+      "link": "https://drive.google.com/uc?id=1sNixt95RpAp71_RoBqTTX7dKURdS2lAa&export=download",
+      "format": "3MF",
+      "date": 1792778633780
+    },
+    {
+      "title": "@avante3d_Piccolo_Knitted_Multipart",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1NchnLaVI7FkkAAv6pfCoTcm2BvFh5UGp",
+      "link": "https://drive.google.com/uc?id=1qbIm_TMEtGQSK5sZS3HQnULgcXSP94UF&export=download",
+      "format": "3MF",
+      "date": 1792778615993
+    },
+    {
+      "title": "stl-hub--dragon-ball-z-a01d89e1e44a4a12b6be14e81",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Fvd_wH7uWsk1J0DxBKZCZua4XO5c7UiX",
+      "link": "https://drive.google.com/uc?id=1_ypASmvTnQg5KaOL3-ZK_rwgpk9LRPEg&export=download",
+      "format": "ZIP",
+      "date": 1792786708105
+    },
+    {
+      "title": "@avante3d_Kid Buu crochet",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11ko2Mzz6Y25350zUcb_rL3YLQM0PIvPP",
+      "link": "https://drive.google.com/uc?id=1ZGCRafnZaKDU5VTAEe9p1mDjV2CLh_pD&export=download",
+      "format": "3MF",
+      "date": 1792756484291
+    },
+    {
+      "title": "PROTO_9_FRIEZA",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=12Nnyx1bHtOUYJMIJtcxzEjkKqtVpSTHc",
+      "link": "https://drive.google.com/uc?id=1xXPmFExJReBOC50ed8gauEo2Iwvvaitr&export=download",
+      "format": "ZIP",
+      "date": 1792692036890
+    },
+    {
+      "title": "trunks",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mchrjS3XTJ31CXJ7OlNFbN3iEOQRYApb",
+      "link": "https://drive.google.com/uc?id=18GUtzaEmhG8Cl8KnEywWQ40p59JATqws&export=download",
+      "format": "3MF",
+      "date": 1788285038044
+    },
+    {
+      "title": "majinboo-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1bdro_jTWFlE6hx_AuGTy5ILbBAjyXJuV",
+      "link": "https://drive.google.com/uc?id=1e2-N4G3b1RotPoSuGAzNB7ThY3xUAeYV&export=download",
+      "format": "ZIP",
+      "date": 1792632545029
+    },
+    {
+      "title": "Lucas Perez - Kaio-shin del Sur",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Q6766OtRyylfrPjE8g4W8b8hL6A7MmZF",
+      "link": "https://drive.google.com/uc?id=1_EA2y5MbRuLmdTmcE_QEalMz7nzrJfCD&export=download",
+      "format": "RAR",
+      "date": 1792632650776
+    },
+    {
+      "title": "Lucas Perez Studio – Cell Max",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rmVIpc44DQsS1o1S6inQ0hjh_2NWKani",
+      "link": "https://drive.google.com/uc?id=1ArWQCc3O8BsEc-JD80zGhDPoA5NVWN_k&export=download",
+      "format": "RAR",
+      "date": 1792632671755
+    },
+    {
+      "title": "Lucas Perez Studio - 2024-10 - Piccolo fix",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1z3ZbW_PCWo0xXtTf7bG1-HEP2lqFTR0u",
+      "link": "https://drive.google.com/uc?id=1gjXU41xKF1jeTTTgYW4ViouywdKeAqKQ&export=download",
+      "format": "ZIP",
+      "date": 1792632615616
+    },
+    {
+      "title": "North Kaio",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1p3vTEXtsx_C9uBq-8dzM8864rlJ8GsxI",
+      "link": "https://drive.google.com/uc?id=18YW_dQc6vecX28WusMo1WCPwpJi2YBWo&export=download",
+      "format": "ZIP",
+      "date": 1792632628789
+    },
+    {
+      "title": "Dragon Ball GT - Goku 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rraHNNPg_sc2rtO6515RhMKOCss_7SJM",
+      "link": "https://drive.google.com/uc?id=10i35Wi-fc9ySGoNlx-eX-fCvIdHjFWQ9&export=download",
+      "format": "3MF",
+      "date": 1792609412290
+    },
+    {
+      "title": "Dragon Ball Z - Android 16 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1APwsCFxbTonincjEprumnxInb6S-GZRk",
+      "link": "https://drive.google.com/uc?id=1fs2iZ6nUmyWmaP9AxLXHPbS7RhzgUoDK&export=download",
+      "format": "3MF",
+      "date": 1792426617508
+    },
+    {
+      "title": "Dragon Ball - Androide 13 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1_p2IlJEmi_fn34DQ4nwkscyj5Sr2m0t7",
+      "link": "https://drive.google.com/uc?id=1m9Z3k5ukpRuezBsYAjBqVVnjCRB71SB1&export=download",
+      "format": "3MF",
+      "date": 1792426712819
+    },
+    {
+      "title": "shenlong",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1UDMwOE-3wC5Zi1f2Gszu8V60VZO1RnPq",
+      "link": "https://drive.google.com/uc?id=1AdiKvsPiXE0TLgWwC9xUpVV1m6pLtFz5&export=download",
+      "format": "3MF",
+      "date": 1792330716882
+    },
+    {
+      "title": "STL files(3)",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=13XSXZvaCutwlW8fhMtzIFzPHHSiVJpxM",
+      "link": "https://drive.google.com/uc?id=1uxe9Wh3E5tdot0zG5uB4UKyhHmiEpE0c&export=download",
+      "format": "RAR",
+      "date": 1792327481343
+    },
+    {
+      "title": "STL files(1)",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cCfhu77Poq6NUj3drsw1ORCCFsot5yLl",
+      "link": "https://drive.google.com/uc?id=1O8aqqYDQh6eA0EQohYicCrVD3MuttrN8&export=download",
+      "format": "RAR",
+      "date": 1792283808441
+    },
+    {
+      "title": "STL files",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-kAO97gVpYlH0a4M6wgMTumMJi3fdpC5",
+      "link": "https://drive.google.com/uc?id=1P9g4MqMjOK0BUIo69DivD-c2d-ANnMOf&export=download",
+      "format": "RAR",
+      "date": 1792283628325
+    },
+    {
+      "title": "Dragon Ball - Goku Super Saiyajin 4",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1tMr0-ZC3TwTKZlFJflWKeOT5xlMwByM3",
+      "link": "https://drive.google.com/uc?id=1deHq_tebuvVakwsW49z9ow3IPSbPq95-&export=download",
+      "format": "ZIP",
+      "date": 1792088725562
+    },
+    {
+      "title": "Dragon Ball - Android 18",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1zH_30ctdTOsSWHAhBvbslKFcZGDBWYZN",
+      "link": "https://drive.google.com/uc?id=1V6ucfyKlIYMa-M3vQTjKYf5uCiOpEcw5&export=download",
+      "format": "ZIP",
+      "date": 1792088731962
+    },
+    {
+      "title": "Master+Roshi+3Dv2",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cdRkj67KPxHhuBLUxQuBV48-H6ZX-odP",
+      "link": "https://drive.google.com/uc?id=1qaPcGorNsvRAVAasqV-jod86mMV26hMc&export=download",
+      "format": "3MF",
+      "date": 1791413303432
+    },
+    {
+      "title": "ozaru-fan-art-no-ams-multipart-dragon-ball-stl3d",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1GuHmiVFBvWMnJ4rjltby1vsmou9KATvl",
+      "link": "https://drive.google.com/uc?id=1VzWxkV4IN0TuUqRDAjj6rDpDjk-H-5bz&export=download",
+      "format": "ZIP",
+      "date": 1791249164473
+    },
+    {
+      "title": "000_t.me_@o3DLab_",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=19AOJStgZW0U5fuVhik1KZq57QzZA4eSn",
+      "link": "https://drive.google.com/uc?id=1mhliGNLOyouOSLdhni5192wn4qfeGy__&export=download",
+      "format": "3MF",
+      "date": 1790944878542
+    },
+    {
+      "title": "android-18-urban-vibes-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1BwGd0t0q8dQTDE4SWlDUbM-p8XHC0-5z",
+      "link": "https://drive.google.com/uc?id=11y8mcYNDXOSIRB8SdVj3lAPENj7Oo11T&export=download",
+      "format": "ZIP",
+      "date": 1790687124953
+    },
+    {
+      "title": "Dragon Ball - Tien Shinhan 20cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1i8DYdChavHeh1QCdgzHegJsvKNGqmUcC",
+      "link": "https://drive.google.com/uc?id=1J5haJKqofvBcICZ20F3QG-vsdCsFEk4U&export=download",
+      "format": "3MF",
+      "date": 1790618495049
+    },
+    {
+      "title": "Dragon Ball - Urban Vegeta - Streetwear",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cytg84WHYSdN6X2qHqoUB0kzkT8RUzc6",
+      "link": "https://drive.google.com/uc?id=1ya_g6UURCWMI0utmRzq98TEHTq7Qiusg&export=download",
+      "format": "3MF",
+      "date": 1790618503616
+    },
+    {
+      "title": "Dragon Ball - Super Saiyan 4 Vegeta",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1UBhBRaKcR_Jenqdt9_Xn9_4CnyhY_AEv",
+      "link": "https://drive.google.com/uc?id=1kyGDFclixRTd3SMsSDJahmqtOelrklnu&export=download",
+      "format": "3MF",
+      "date": 1790618500433
+    },
+    {
+      "title": "Dragon Ball - Golden Cooler_45cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1wIP6Wv9Ltt01GJAeHmJvyS89iA3ZB1us",
+      "link": "https://drive.google.com/uc?id=15E3D8PALw7IWPOpnBE0BoFyxyABYzSfV&export=download",
+      "format": "3MF",
+      "date": 1790612618524
+    },
+    {
+      "title": "Dragon Ball - Goku Super Saiyajin",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1VDil_Mo6bJKEA40c75xhN8x1uRwm4bAJ",
+      "link": "https://drive.google.com/uc?id=1K_VRtaaxPAqLYWnj7ilxnLVkCnjEtR7m&export=download",
+      "format": "3MF",
+      "date": 1790612284181
+    },
+    {
+      "title": "Dragon Ball - Goku SSJ3 Urbano",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1DN_uSSpb2MFZ9Vyuj8_a-UctMpwTak-f",
+      "link": "https://drive.google.com/uc?id=1SxtF76xy8vqPVfmm8QHgvBBaFPDJalJJ&export=download",
+      "format": "3MF",
+      "date": 1790612279640
+    },
+    {
+      "title": "Beerus+The+Destroyer 56cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1a_trhLHdZOEjZBOKJoKH7CMAaCRAfQbc",
+      "link": "https://drive.google.com/uc?id=18DvTyE7qJbn64WvVdbdCGROMbTCWPHC8&export=download",
+      "format": "3MF",
+      "date": 1789994034634
+    },
+    {
+      "title": "KID GOKU - LUCAS PEREZ",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=13b4Nn-IGXonKF42sWklNEqQ0KxMEJyUQ",
+      "link": "https://drive.google.com/uc?id=1n_mX-lIjAoPlFtG7f55U0WL2E8NnRNim&export=download",
+      "format": "RAR",
+      "date": 1789956096497
+    },
+    {
+      "title": "DIORAMA LUNCH",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1SVqIEbWokeB0BlkBZBOUg0oRpvkxQXO_",
+      "link": "https://drive.google.com/uc?id=1lS--8wkPn-fV2bVWeDl7sjncjj1Yfxvm&export=download",
+      "format": "RAR",
+      "date": 1789956159843
+    },
+    {
+      "title": "ACIENT GOKU",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1WY8mNF7-L3iDa1skvnBGy9939Kvf8t8I",
+      "link": "https://drive.google.com/uc?id=1lxh6LaFeMa0pS8QrTgubDJvI2PFswREZ&export=download",
+      "format": "RAR",
+      "date": 1789956230416
+    },
+    {
+      "title": "Jiren",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1JPEhJgu5velR6X7Tny9Z8gX1FA8dfABv",
+      "link": "https://drive.google.com/uc?id=12B-QIfbnJIJn2C7jpMOmYN6K0ObOnxxp&export=download",
+      "format": "ZIP",
+      "date": 1789924777021
+    },
+    {
+      "title": "Goku + Base",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1DdkospURVEHlTh7FJMfXzNDVYF5pQ9i7",
+      "link": "https://drive.google.com/uc?id=1Qyt1Un6ZwIkVB8HPBF4Jtqz7NvRup5uY&export=download",
+      "format": "3MF",
+      "date": 1789664085169
+    },
+    {
+      "title": "Black Goku Fan Art 35cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xBSKd_tB7ZGPmFILE8IxYhzG_79xbjsC",
+      "link": "https://drive.google.com/uc?id=11jI5at1d1U9-FbrjqTZYvpaGe9yckeb6&export=download",
+      "format": "3MF",
+      "date": 1789443158441
+    },
+    {
+      "title": "Jiren - 59cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1biz5-m6U-TIqXyE0RZrIIsqDCZZD2dwQ",
+      "link": "https://drive.google.com/uc?id=1-gBniPwO6qIdvxzIsHl4z9PueqmvzFCo&export=download",
+      "format": "3MF",
+      "date": 1788284938581
+    },
+    {
+      "title": "Majin boo",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1SSf_cardGWT1yLLFIHXjxPliy10XvuOm",
+      "link": "https://drive.google.com/uc?id=1j8Niyyt5ioWAnKHDyPXBDk4gll5WwQ_-&export=download",
+      "format": "ZIP",
+      "date": 1788284945514
+    },
+    {
+      "title": "Black_Frieza_485mm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=17X4cbvUV15HMTYuJY9ukLe6gOm4788kY",
+      "link": "https://drive.google.com/uc?id=19EABnpjBjdBCZAkQ4kfeJCmw61_D7A78&export=download",
+      "format": "3MF",
+      "date": 1788284700337
+    },
+    {
+      "title": "Piccolo",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1dC7psdWj1B8ebOeYz6sQqekYvWgENLaZ",
+      "link": "https://drive.google.com/uc?id=1QZDCcytMITKCbNrjyDNTd74DAJEUPP9_&export=download",
+      "format": "3MF",
+      "date": 1788285013657
+    },
+    {
+      "title": "Piccolo Fan Art (No Ams-Multipart) Dragon Bal",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=10c2FyNkn8kW_2ujDpu0T2fcZ0JavW-FS",
+      "link": "https://drive.google.com/uc?id=1MBzrmlVR75oZGW9hZipIofdHrerFk3eY&export=download",
+      "format": "ZIP",
+      "date": 1788285006818
+    },
+    {
+      "title": "no-21-25cm-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1bwZEY-6oQGc3JaMERxuyFNiIelIEbjM8",
+      "link": "https://drive.google.com/uc?id=1CFzeoVlgRUzvfMtAYuphF6rlxZ6nsN5Y&export=download",
+      "format": "3MF",
+      "date": 1788284991180
+    },
+    {
+      "title": "Bills",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1C-JeiPJeQ1kCFOUqL0XusXGJLeg4d2g4",
+      "link": "https://drive.google.com/uc?id=1zUGkfNAOeetLoqGYy9COaaPAive8ezbj&export=download",
+      "format": "ZIP",
+      "date": 1788284691413
+    },
+    {
+      "title": "Goku Black",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1UOgRFd1FRLPXnFNtNsuSpMeMUSXKvmRJ",
+      "link": "https://drive.google.com/uc?id=1I6hFiKDIzni9droA6C-AZOzoTJM4R6iG&export=download",
+      "format": "ZIP",
+      "date": 1788284865644
+    },
+    {
+      "title": "Gothenks",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mVYuz3ZYuUDDcQAS-26ftXYKTZFdYE7r",
+      "link": "https://drive.google.com/uc?id=1EyjrrxqvoUxdRJy07zsQaI06Yb_nGMCw&export=download",
+      "format": "ZIP",
+      "date": 1788284931385
+    },
+    {
+      "title": "son-goku-urban-vibes-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=19Lm97D9CM2TzzYxkrW4TGk7nJayqBF3m",
+      "link": "https://drive.google.com/uc?id=1Rsq7wymS4hJ4dxgzulPcXgjads7yALoS&export=download",
+      "format": "ZIP",
+      "date": 1788285032062
+    },
+    {
+      "title": "majin-buu-urban-vibes-stl3dbr",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jhQOerrSX4I1gmwORkIlnapT7MUylMdk",
+      "link": "https://drive.google.com/uc?id=1dCBrKI383AUpanKIwa7noQf8RwU0QqMK&export=download",
+      "format": "ZIP",
+      "date": 1788284971822
+    },
+    {
+      "title": "vegito",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1C64DBIZAdFMAg6pX0CTrAOpnPgSpvcyN",
+      "link": "https://drive.google.com/uc?id=1XlWQET_lok_O34Gxlx4VEihrD-8kbl4d&export=download",
+      "format": "3MF",
+      "date": 1788285100043
+    },
+    {
+      "title": "gogeta",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1vU_w52p-QgopXDJqHhe-uxEFefLs1Wav",
+      "link": "https://drive.google.com/uc?id=17KcpwGhNdN3fmnNSr1ACH1EiE5NKVPSF&export=download",
+      "format": "3MF",
+      "date": 1788284859131
+    },
+    {
+      "title": "goku",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
+      "link": "https://drive.google.com/uc?id=1LX-1Rpr2d8dXWYafadG5AlueAw-Z3emQ&export=download",
+      "format": "3MF",
+      "date": 1788284900394
+    },
+    {
+      "title": "vegeta",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1QhqPmLmXFmJ8LbtqyemNZRJlpz12RGBd",
+      "link": "https://drive.google.com/uc?id=1liqZ1Fp8GkLbF9TwmohKaFvqxKmewtYQ&export=download",
+      "format": "ZIP",
+      "date": 1788285078944
+    },
+    {
+      "title": "Vegeta_22CM",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1H5f1aixRNCpXwiJAqqbQe93j7VNLL0l5",
+      "link": "https://drive.google.com/uc?id=1qrAbFdVFPB8Vu4CqUQYo_lLD6c5CK4Ox&export=download",
+      "format": "3MF",
+      "date": 1788285085534
+    },
+    {
+      "title": "Goku_22CM",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1n7Uw45mat-5PjHEl5TB5ckJ7BJa1zZo2",
+      "link": "https://drive.google.com/uc?id=1i3rRM7qfB_AvkfYnfiHTkuHOkEhgrghv&export=download",
+      "format": "3MF",
+      "date": 1788284908321
+    },
+    {
+      "title": "Vegeta Urban",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mtPqYn_EkiQ4MYABPfhOqsjk5kD3bmyU",
+      "link": "https://drive.google.com/uc?id=1jjZZbOrujHifaFQOiVzYHnom992F_FWZ&export=download",
+      "format": "ZIP",
+      "date": 1788285055806
+    },
+    {
+      "title": "Dragon Ball Z - Kuririn",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1uCrOxEh8RV9GJx-PBHEDcgQg4RIRawt-",
+      "link": "https://drive.google.com/uc?id=1wkNhxwUY4A0FPIbTNMPbARnaibEsfTMA&export=download",
+      "format": "3MF",
+      "date": 1788284776327
+    },
+    {
+      "title": "Dragon Ball Z - Goku",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1lvEGIfqM1Cje2Xuu14WHgpBCqVJvzfd5",
+      "link": "https://drive.google.com/uc?id=1jnc6NQNJueGG_-e5tUnU640H7OX6Gltr&export=download",
+      "format": "3MF",
+      "date": 1788284769545
+    },
+    {
+      "title": "Dragon Ball Z - Gohan",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=114CeNntk4ZJ42cW6lwX2V-ibvv74D_wF",
+      "link": "https://drive.google.com/uc?id=1fmpVff3km3JxfK_-oJkwNLn3hp0xTebK&export=download",
+      "format": "3MF",
+      "date": 1788284758679
+    },
+    {
+      "title": "Dragon Ball Z - Trunks do Futuro",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=14iCh0MD_tGGBdwP4_QxlAv98brJm-Yif",
+      "link": "https://drive.google.com/uc?id=1wDTSVySVI95MlqzZg5Mg_F7wkhis2_9g&export=download",
+      "format": "3MF",
+      "date": 1788284813962
+    },
+    {
+      "title": "Dragon Ball Z - Tien Shinhan",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Zgetgie7o6F4HzhY87E50vaQ4ofbz_Cz",
+      "link": "https://drive.google.com/uc?id=1oDq8pAvUDrffMPPEYilUJJOr1PUEuViA&export=download",
+      "format": "3MF",
+      "date": 1788284797779
+    },
+    {
+      "title": "Dragon Ball - Broly SSJ Lendário",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1x994LAnXYiPP5Qu8UyLHdnqDuHFs_-ag",
+      "link": "https://drive.google.com/uc?id=1RubUnEGk4Z6y8FVUHBnOBGneVT_eIws2&export=download",
+      "format": "3MF",
+      "date": 1788284716857
+    },
+    {
+      "title": "Dragon Ball - Muten Roshi",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1dP68SXaCLhkYgAvQOZ_o6s5ef1LVM5os",
+      "link": "https://drive.google.com/uc?id=1S1_Mg7XGxrMgOaTghB5uoDlGlgN0a-8A&export=download",
+      "format": "3MF",
+      "date": 1788284732638
+    },
+    {
+      "title": "Dragon Ball - Majin Buu 25cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Ds-yFmBUmHk-6b8FpIKonCsRI0TtGfUk",
+      "link": "https://drive.google.com/uc?id=1y_HwTGoSyKmr5yP72j-saee2SThM0Fts&export=download",
+      "format": "3MF",
+      "date": 1788284721961
+    },
+    {
+      "title": "Dragon Ball - Piccolo",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MFD7yGhocBNUg_E27FYaMpnEa-xQku5h",
+      "link": "https://drive.google.com/uc?id=15_NCWYQA6GA6SL5IrHXT2iQPk2WuoIyx&export=download",
+      "format": "3MF",
+      "date": 1788284743360
+    },
+    {
+      "title": "Frieza - 43cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mEq9WNkRqkAGtRvl4lH9v7s0sfRrZadL",
+      "link": "https://drive.google.com/uc?id=1AXvq-QZ19axeFfeyPZ0ZMaPuRw40LzfX&export=download",
+      "format": "3MF",
+      "date": 1788284836700
+    },
+    {
+      "title": "Frieza Black - 45cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1uP5XbXxSU5y5_lXe54VaQ4SyVJzgCTJ7",
+      "link": "https://drive.google.com/uc?id=1HTj6D0SJuIktAYHxmVjVcFuBnKBMqRyM&export=download",
+      "format": "3MF",
+      "date": 1788284843636
+    },
+    {
+      "title": "Frieza Golden 45cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=139kru3YwxWs1oWySLcnaqV040YrBrhU2",
+      "link": "https://drive.google.com/uc?id=1DbDHzBYJGk5YGSRyjb7kLZIpU_p9d3bJ&export=download",
+      "format": "3MF",
+      "date": 1788284852420
+    },
+    {
+      "title": "Perfect Cell - 68cm",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1ZEmatmEg7e-OLOpK-C4QtNxPhE2-utop",
+      "link": "https://drive.google.com/uc?id=1QYWCIkePvBZ7MvKGDWalxCXvtY08yyiQ&export=download",
+      "format": "3MF",
+      "date": 1788284998029
+    },
+    {
+      "title": "Goku SSJ4",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fG5sLTy6Iyjk9hMztWiCC2zh1O1iywIT",
+      "link": "https://drive.google.com/uc?id=1DmkrkrRqAooUUbnhsdhNyoDVZXT_XKo8&export=download",
+      "format": "3MF",
+      "date": 1788284879087
+    },
+    {
+      "title": "FINAL_Goku_SSJ4_Blue+MK",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=19-YwBStLoJ7IBDtBF7rUwBCfzZ22xj9H",
+      "link": "https://drive.google.com/uc?id=1Qc3iqNp9OFo2k99KZv9eCXiVOEBN0w4R&export=download",
+      "format": "3MF",
+      "date": 1788284828865
+    },
+    {
+      "title": "goku+no+ams+bambu",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1B7Aij-X08O46qxlk9l_XIt-RwhdaHPDQ",
+      "link": "https://drive.google.com/uc?id=1U_TCFNwZ3-rkbyAR6cvP9pewWstAdTGq&export=download",
+      "format": "3MF",
+      "date": 1788284893436
+    },
+    {
+      "title": "Goku Posição Limite de Ruptura",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
+      "link": "https://drive.google.com/uc?id=1Hf75Feb7XC8iuKfSBvSMWX1vMwokt_H9&export=download",
+      "format": "3MF",
+      "date": 1788284871273
+    },
+    {
+      "title": "mario-goku-fan-art-no-ams-multiparts-3mf20260505-1-slnqq4",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1bc6n-C76bOaclHCW69i5A19hqzoJJ8MG",
+      "link": "https://drive.google.com/uc?id=10RvzlLVcuti8XmletNffG2v9IxnZw16t&export=download",
+      "format": "ZIP",
+      "date": 1788284985536
+    },
+    {
+      "title": "Goku+kid+",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
+      "link": "https://drive.google.com/uc?id=1plSQMxo5JgJv7cHeescNHHc959xb0Muf&export=download",
+      "format": "3MF",
+      "date": 1788284887142
+    },
+    {
+      "title": "Goku_kid_",
+      "category": "DRAGON BALL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
+      "link": "https://drive.google.com/uc?id=1S_9gKyyj6AneqIi67Rkp8NJsNwI-BvbH&export=download",
+      "format": "3MF",
+      "date": 1788284914915
+    },
+    {
       "title": "PRJ_TELEGRAM_CANECA_SCHUMACHER",
       "category": "CANECAS",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1W98J6F-29B2kWf1YSoZ_0NY15SX7E-xq",
@@ -321,366 +1385,6 @@
       "date": 1789144231204
     },
     {
-      "title": "Baby Groot Natal 22cm",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1gk1ffqeB19_ommVCxKZ6BUFoC16cZ9oF",
-      "link": "https://drive.google.com/uc?id=1-4KXQLd-IHygcC33z_Z_xHL4AjPHE6C6&export=download",
-      "format": "3MF",
-      "date": 1796594941099
-    },
-    {
-      "title": "Abyss Raku",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1FqyFmHCHrNa3BRsr2zOXnG2aqDCfPreF",
-      "link": "https://drive.google.com/uc?id=1NB1H_gyUUwKRzajhGNNmiHouimmAtMU5&export=download",
-      "format": "3MF",
-      "date": 1796594936982
-    },
-    {
-      "title": "Ana - Corrida de Domingo 45cm",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Wzc1cRZkaCArYTIhD2frO-6siJflgeKo",
-      "link": "https://drive.google.com/uc?id=1gSHsgxKc1zedjq73GCVaNp2p3H4VxbEX&export=download",
-      "format": "3MF",
-      "date": 1796594944877
-    },
-    {
-      "title": "Vegeta Vasco",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1gV2R85WN1Dfx7V6VQi70RYjsnsOG3lXw",
-      "link": "https://drive.google.com/uc?id=1yGq4cE7L13LJGmvmLQ9iOO1jz2k14REc&export=download",
-      "format": "3MF",
-      "date": 1796594948710
-    },
-    {
-      "title": "Vegeta Palmeiras",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1PjFvipwy-IvfhyIRTAXB85fXiPD5RJQb",
-      "link": "https://drive.google.com/uc?id=1M-1iD3KVI5WyzH_o0OUEEbNdbKi4oQjV&export=download",
-      "format": "3MF",
-      "date": 1796594933929
-    },
-    {
-      "title": "Mascote Atletico Goianiense",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1JM2aB6028ErcbGu8x1DwtSmQ847GIUFh",
-      "link": "https://drive.google.com/uc?id=1x_6ddDHn577Pvs6FuTMenY47_qPNy4E2&export=download",
-      "format": "3MF",
-      "date": 1796594972466
-    },
-    {
-      "title": "Goku Palmeiras e Flamengo",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1ITwaIPEvfAiUp9slMdtQqJq380OQlyBz",
-      "link": "https://drive.google.com/uc?id=13v_wgtCiiHn95TZqBQ7kXNaCb37BWcGg&export=download",
-      "format": "ZIP",
-      "date": 1796594968867
-    },
-    {
-      "title": "Goku Vasco",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1kSLhcFO_S_llUJDlqD-UrcQwPGmvK3O8",
-      "link": "https://drive.google.com/uc?id=1CwrtEjqOEeCmh4W8bTfZDze9IuDYc3ni&export=download",
-      "format": "3MF",
-      "date": 1796594978071
-    },
-    {
-      "title": "Jason Duval GTA VI",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1XOaZFLixpqyJ1fMJQWZzSCufvgtf5HKL",
-      "link": "https://drive.google.com/uc?id=19HNQQSJZ9MS2XOYTlEGMkQylHrbsZB9G&export=download",
-      "format": "ZIP",
-      "date": 1796594982771
-    },
-    {
-      "title": "Jason Duval (GTA VI)",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1ZWxQZ-cNgZyODU4F423tf3FhAxy8n9OA",
-      "link": "https://drive.google.com/uc?id=1_ubGbvy6Yy5XrUR80SEasNsaQoszbg_F&export=download",
-      "format": "ZIP",
-      "date": 1796595019696
-    },
-    {
-      "title": "MINNIE MOUSE URBAN — CHRISTMAS EDITION",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MDjGWmOEBCPzbjKrHtUUPbyIK-oOFy2_",
-      "link": "https://drive.google.com/uc?id=141dIOlLPzESqIAUEqrH6fnUt3lbjTvZ-&export=download",
-      "format": "ZIP",
-      "date": 1796595044691
-    },
-    {
-      "title": "Pluto 20cm",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1tFC6EdEamIrBunfDVutsdYbxUgTbHTLd",
-      "link": "https://drive.google.com/uc?id=1EIyPW4sX9AmxSYSRFRf2PnEPhu1pCql_&export=download",
-      "format": "3MF",
-      "date": 1796595047965
-    },
-    {
-      "title": "Capacete_Senna",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jQ3IDkhpKlOrzHBVL1QE0XpIJptq0Zw6",
-      "link": "https://drive.google.com/uc?id=1U2LGXf2zvcTj2l8aRXD-ghTkxKULQXK5&export=download",
-      "format": "ZIP",
-      "date": 1796576636776
-    },
-    {
-      "title": "Snoopy Doom",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1s5m4hQWK41EfWtui_3OZJltIaW10fuu7",
-      "link": "https://drive.google.com/uc?id=1dZbYE4UPKlmqKK7p8f-pnOt1txZLAfRj&export=download",
-      "format": "3MF",
-      "date": 1796568630414
-    },
-    {
-      "title": "HULK Multipart No-AMS",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fK12PGkoC7JeywdkC1H34D9zA2H8EmXT",
-      "link": "https://drive.google.com/uc?id=1JCuMbKzjOvMv03xQ7aXnJctZy7Kt9UH5&export=download",
-      "format": "ZIP",
-      "date": 1796568621277
-    },
-    {
-      "title": "Christmas Taz – Finally",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1SoZlp_3Sxu5m2IOYZBuVUmFGIkIfq6Dt",
-      "link": "https://drive.google.com/uc?id=11E5B7QrWpXPHFKweIHfAkk6V4ySvZJgn&export=download",
-      "format": "ZIP",
-      "date": 1796568637631
-    },
-    {
-      "title": "Majin Buu Window",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Ar_f7woA4n2cs1fDBjyWoHRWvZDiJmxk",
-      "link": "https://drive.google.com/uc?id=1M4TZqmfH_nrL6NAJF_oj7MdZ-dm4ugC6&export=download",
-      "format": "ZIP",
-      "date": 1796568643335
-    },
-    {
-      "title": "Garfield – The Grumpy Christmas Elf",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1hdgl2pROA6y8zTw_DCqKwp38H0XW0F0w",
-      "link": "https://drive.google.com/uc?id=1BlWZ6B6HjdCVoV5j5tFG7OsfV4kZ6wZp&export=download",
-      "format": "ZIP",
-      "date": 1796568612615
-    },
-    {
-      "title": "Cowboy & Cowgirl XL",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1YdMekYnPowcELS2H25YgIezT2trn828a",
-      "link": "https://drive.google.com/uc?id=192U7cPpZRqPhrcPbM8EHUiChNR-TWpci&export=download",
-      "format": "ZIP",
-      "date": 1796568654734
-    },
-    {
-      "title": "Patrulha Canina - Liberty 17cm",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1930A_X-KwDlJN-lysHM2BTsogtkYjnxK",
-      "link": "https://drive.google.com/uc?id=1GOfnNy2HNcfIOfAxyvbEyxz__hcJwrsS&export=download",
-      "format": "3MF",
-      "date": 1796568659562
-    },
-    {
-      "title": "Robert o Zumbi",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1l3cI4fStKaOpCjtu53HAQqt8QEXPE4Uk",
-      "link": "https://drive.google.com/uc?id=13nrLbPIslkPQVnnCH5mjuDyYkh7pa7KE&export=download",
-      "format": "3MF",
-      "date": 1796568664386
-    },
-    {
-      "title": "spidi+smoking+clean+20+cm",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1k8x5Hg29K0gruPikrRJbb68ceZzgtqWc",
-      "link": "https://drive.google.com/uc?id=1k_-M7JihFz_IpjzLvTom2VHeI7ViECxa&export=download",
-      "format": "3MF",
-      "date": 1796568667977
-    },
-    {
-      "title": "Tweety Bird - Piu-Piu",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1tZ-unWqyXAa-4gZ_lnYynLJ7OROwq0_v",
-      "link": "https://drive.google.com/uc?id=1BWBCxh4MvBgWCI00Mxbm1LVll356XUEV&export=download",
-      "format": "3MF",
-      "date": 1796568671847
-    },
-    {
-      "title": "Veil Petal - Sculptural Decor",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fLD-R3HB6Na8NBMr0OAa1tKlmqWb6bqC",
-      "link": "https://drive.google.com/uc?id=1eG45m7KB9IOK3wEYsAQ3qBvjNA3eMYLR&export=download",
-      "format": "3MF",
-      "date": 1796568676629
-    },
-    {
-      "title": "Pokémon - Lapras e Mimikyu",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1pP0LVet_lf6UQn1xAhZVNh6S_yKb8Vff",
-      "link": "https://drive.google.com/uc?id=1daQh_MibHdK7E7qkx5q-33JrXNCYg0Xy&export=download",
-      "format": "3MF",
-      "date": 1796568686513
-    },
-    {
-      "title": "003",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-ITvN0sdlMOs0EApScPbhj6AWYaAEjDN",
-      "link": "https://drive.google.com/uc?id=1yuLDpH6d2v0CqiWOTo8p_4z0axeFUrR2&export=download",
-      "format": "3MF",
-      "date": 1796568682460
-    },
-    {
-      "title": "毁灭博士1.0 18CM 100_",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1F2HNUZ--xWH2RT6edKSAZq9AEPWqWuFP",
-      "link": "https://drive.google.com/uc?id=1-KaKCmEo9lqrWgKvGEOJ8wBBt8YstI0O&export=download",
-      "format": "3MF",
-      "date": 1796568690119
-    },
-    {
-      "title": "Monitor+Tobi",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rp8DtuHF-AxIaYL4jMwtHq0uSe-eqsJN",
-      "link": "https://drive.google.com/uc?id=1h5l5kpnxtgunjO3QPxjOkmgMz5Ek_fbw&export=download",
-      "format": "3MF",
-      "date": 1796568694767
-    },
-    {
-      "title": "2+org - faster",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1kMgbq7DAyWuBkbqBmcpiUQn61qXtcCfa",
-      "link": "https://drive.google.com/uc?id=1ltMUFxNRynxU2L0XFEIga1b2wSfckFIw&export=download",
-      "format": "3MF",
-      "date": 1796568699117
-    },
-    {
-      "title": "omb-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1WLDva0ohBpqtIrNHO50ov9idg23Mz3bm",
-      "link": "https://drive.google.com/uc?id=1UioXm3cqhhwaKUIjlc0fuUZNXANrihfe&export=download",
-      "format": "ZIP",
-      "date": 1796568703751
-    },
-    {
-      "title": "kokushibo-demon-slayer-sem-ams-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Paz-NHty5jmg2hqq-U7aK5VmZu1irmB3",
-      "link": "https://drive.google.com/uc?id=19RJapQaPmQn0PMf4NIs1HEpAJsGt5-Nz&export=download",
-      "format": "ZIP",
-      "date": 1796568708337
-    },
-    {
-      "title": "arquivos-3d--colecao-8-santinhos-mini--modelos-3",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1HX4NNKD0f8xRY5Ms8L0zQ6mL082_padN",
-      "link": "https://drive.google.com/uc?id=1J9umLDYO_w_K92cUMu2NDNZQtHweJjkD&export=download",
-      "format": "ZIP",
-      "date": 1796568717260
-    },
-    {
-      "title": "articulated-christmas-dragon-multicolor-print-in",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MKMlHxfpzbw1RseU12T__6QEBidnfdmO",
-      "link": "https://drive.google.com/uc?id=1y9N61xM87YU9Vr9e9SKT9735faAwAt18&export=download",
-      "format": "ZIP",
-      "date": 1796568731293
-    },
-    {
-      "title": "azure-dragon-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1WyxZaUsCAmug1uY7nHuLNfzvdzEJzd6h",
-      "link": "https://drive.google.com/uc?id=19hfcUOF766YtO_1QCj5kGv_AVDlcsLJu&export=download",
-      "format": "3MF",
-      "date": 1796568724035
-    },
-    {
-      "title": "broly-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xXCKt1RmUjlAn2DIHXHE_41-NtjGmU5n",
-      "link": "https://drive.google.com/uc?id=17q8O9lD9pm1PpbTJcLfYhFJie3Y0Q1Gg&export=download",
-      "format": "3MF",
-      "date": 1796568735851
-    },
-    {
-      "title": "christmas-village--3d-print-model-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fKObFShMsz7pXSbFNcr-IH4euUOVY8DN",
-      "link": "https://drive.google.com/uc?id=1TLF66KwQemSm1A64j81ix-XVJ7ho-hyY&export=download",
-      "format": "RAR",
-      "date": 1796568746473
-    },
-    {
-      "title": "enchanted-luna-moth-lamp-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1dUc7jYwrjnp-zuQy8w5dC8WWw3r3Wzp1",
-      "link": "https://drive.google.com/uc?id=11Sfm-zVOXdj028oTmm57BJA1peMc72Fx&export=download",
-      "format": "ZIP",
-      "date": 1796568750550
-    },
-    {
-      "title": "fleximinicyclop4colorsams-fix-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1W_G5qKrvTjl0Out5G5qMtbCoDQmGW7Mk",
-      "link": "https://drive.google.com/uc?id=1HASNT3Bf6YFrtxP2eaZfr4iBtHDWp2jC&export=download",
-      "format": "3MF",
-      "date": 1796568754208
-    },
-    {
-      "title": "gohan-no-ams-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1hNTbIkb92L0NirLpBpvKwLD46n8C-Wi7",
-      "link": "https://drive.google.com/uc?id=1jO5uJwoimDV6Bv1jrV1cAsIT7C8gVZno&export=download",
-      "format": "3MF",
-      "date": 1796568761046
-    },
-    {
-      "title": "goku-no-ams-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1zw6tG9X8UXorrgS1ChPrCqTxAke0FRHF",
-      "link": "https://drive.google.com/uc?id=1bphwXnUMtXaNrGdBmH4Ejg4PVQCA4Ry3&export=download",
-      "format": "ZIP",
-      "date": 1796568607398
-    },
-    {
-      "title": "goldrake-maker-03-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Y5ghfN7iUBtgk8wKwO56Geh9ZaVWcQ_O",
-      "link": "https://drive.google.com/uc?id=1xrgmHN1ycgCz70J6cYI47Yi4M1pdFqEN&export=download",
-      "format": "3MF",
-      "date": 1796568546543
-    },
-    {
-      "title": "jason-duval-gta-vi-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1sFKv94suFc45johzBwwP8xYhMctg9Nn4",
-      "link": "https://drive.google.com/uc?id=1iJtVPuigaVUKi86L8Su96sxZNsYZJ_wh&export=download",
-      "format": "ZIP",
-      "date": 1796568566114
-    },
-    {
-      "title": "BANE",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1z9cVu66EE2Kr7uICCm_waD1H7k9Gu_bu",
-      "link": "https://drive.google.com/uc?id=1Ju-pZeRhupol2JoWPgt6Fp5ttKgK2Ufg&export=download",
-      "format": "ZIP",
-      "date": 1796568601668
-    },
-    {
-      "title": "DR STRANGE Multipart No-AMS",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1LPYDC5eSOJx8EMWVuLw-JncRibHCY-pD",
-      "link": "https://drive.google.com/uc?id=1vyJecipTE5wmaNQIqPBR8Fgvr3SJW1_Z&export=download",
-      "format": "ZIP",
-      "date": 1796568529960
-    },
-    {
-      "title": "BATMAN WHO LAUGHS Multipart No-AMS",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Dbik3Rz9AbT6WB7wGTdRkoMW8x-MPWAp",
-      "link": "https://drive.google.com/uc?id=1a-J-xgq00W_ZRpEBE_Ws73pXxxFLMCNg&export=download",
-      "format": "ZIP",
-      "date": 1796568582116
-    },
-    {
       "title": "GIMLI_LOTR_02122026_104316",
       "category": "COMPRAS EXCLUSIVAS",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1q-P4p-1H-X0eXnEdwnyUN62njMfD0hS-",
@@ -863,6 +1567,22 @@
       "link": "https://drive.google.com/uc?id=1f61lnZqlOB4l46ehLSrUPb-j38Xb93H6&export=download",
       "format": "3MF",
       "date": 1789570744584
+    },
+    {
+      "title": "Jason Duval (GTA VI)",
+      "category": "EXCLUSIVO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1ZWxQZ-cNgZyODU4F423tf3FhAxy8n9OA",
+      "link": "https://drive.google.com/uc?id=1_ubGbvy6Yy5XrUR80SEasNsaQoszbg_F&export=download",
+      "format": "ZIP",
+      "date": 1796595019696
+    },
+    {
+      "title": "BANE",
+      "category": "EXCLUSIVO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1z9cVu66EE2Kr7uICCm_waD1H7k9Gu_bu",
+      "link": "https://drive.google.com/uc?id=1Ju-pZeRhupol2JoWPgt6Fp5ttKgK2Ufg&export=download",
+      "format": "ZIP",
+      "date": 1796568601668
     },
     {
       "title": "BATMAN",
@@ -2863,6 +3583,46 @@
       "link": "https://drive.google.com/uc?id=1e_7JUEE3VUHkH6M5dd9tmT60LxSXp_VV&export=download",
       "format": "3MF",
       "date": 1792330786249
+    },
+    {
+      "title": "Baby Groot Natal 22cm",
+      "category": "DECORAÇÃO NATAL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1gk1ffqeB19_ommVCxKZ6BUFoC16cZ9oF",
+      "link": "https://drive.google.com/uc?id=1-4KXQLd-IHygcC33z_Z_xHL4AjPHE6C6&export=download",
+      "format": "3MF",
+      "date": 1796594941099
+    },
+    {
+      "title": "Christmas Taz – Finally",
+      "category": "DECORAÇÃO NATAL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1SoZlp_3Sxu5m2IOYZBuVUmFGIkIfq6Dt",
+      "link": "https://drive.google.com/uc?id=11E5B7QrWpXPHFKweIHfAkk6V4ySvZJgn&export=download",
+      "format": "ZIP",
+      "date": 1796568637631
+    },
+    {
+      "title": "Garfield – The Grumpy Christmas Elf",
+      "category": "DECORAÇÃO NATAL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1hdgl2pROA6y8zTw_DCqKwp38H0XW0F0w",
+      "link": "https://drive.google.com/uc?id=1BlWZ6B6HjdCVoV5j5tFG7OsfV4kZ6wZp&export=download",
+      "format": "ZIP",
+      "date": 1796568612615
+    },
+    {
+      "title": "articulated-christmas-dragon-multicolor-print-in",
+      "category": "DECORAÇÃO NATAL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MKMlHxfpzbw1RseU12T__6QEBidnfdmO",
+      "link": "https://drive.google.com/uc?id=1y9N61xM87YU9Vr9e9SKT9735faAwAt18&export=download",
+      "format": "ZIP",
+      "date": 1796568731293
+    },
+    {
+      "title": "christmas-village--3d-print-model-stl3dbr",
+      "category": "DECORAÇÃO NATAL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fKObFShMsz7pXSbFNcr-IH4euUOVY8DN",
+      "link": "https://drive.google.com/uc?id=1TLF66KwQemSm1A64j81ix-XVJ7ho-hyY&export=download",
+      "format": "RAR",
+      "date": 1796568746473
     },
     {
       "title": "GOKU NATAL MULTIPARTS.3mf",
@@ -5511,6 +6271,22 @@
       "link": "https://drive.google.com/uc?id=18Cv9GbzaEJ53K8IeJr5uRG72K4QclQUt&export=download",
       "format": "ZIP",
       "date": 1788282314896
+    },
+    {
+      "title": "Veil Petal - Sculptural Decor",
+      "category": "DECORAÇÃO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fLD-R3HB6Na8NBMr0OAa1tKlmqWb6bqC",
+      "link": "https://drive.google.com/uc?id=1eG45m7KB9IOK3wEYsAQ3qBvjNA3eMYLR&export=download",
+      "format": "3MF",
+      "date": 1796568676629
+    },
+    {
+      "title": "enchanted-luna-moth-lamp-stl3dbr",
+      "category": "DECORAÇÃO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1dUc7jYwrjnp-zuQy8w5dC8WWw3r3Wzp1",
+      "link": "https://drive.google.com/uc?id=11Sfm-zVOXdj028oTmm57BJA1peMc72Fx&export=download",
+      "format": "ZIP",
+      "date": 1796568750550
     },
     {
       "title": "Coelho Irritado 2",
@@ -8351,6 +9127,126 @@
       "link": "https://drive.google.com/uc?id=1G6TIB4zoNjaX1xMTr8Zau5Hv092sXbN7&export=download",
       "format": "ZIP",
       "date": 1788281022391
+    },
+    {
+      "title": "Abyss Raku",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1FqyFmHCHrNa3BRsr2zOXnG2aqDCfPreF",
+      "link": "https://drive.google.com/uc?id=1NB1H_gyUUwKRzajhGNNmiHouimmAtMU5&export=download",
+      "format": "3MF",
+      "date": 1796594936982
+    },
+    {
+      "title": "Ana - Corrida de Domingo 45cm",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Wzc1cRZkaCArYTIhD2frO-6siJflgeKo",
+      "link": "https://drive.google.com/uc?id=1gSHsgxKc1zedjq73GCVaNp2p3H4VxbEX&export=download",
+      "format": "3MF",
+      "date": 1796594944877
+    },
+    {
+      "title": "Jason Duval GTA VI",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1XOaZFLixpqyJ1fMJQWZzSCufvgtf5HKL",
+      "link": "https://drive.google.com/uc?id=19HNQQSJZ9MS2XOYTlEGMkQylHrbsZB9G&export=download",
+      "format": "ZIP",
+      "date": 1796594982771
+    },
+    {
+      "title": "Pluto 20cm",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1tFC6EdEamIrBunfDVutsdYbxUgTbHTLd",
+      "link": "https://drive.google.com/uc?id=1EIyPW4sX9AmxSYSRFRf2PnEPhu1pCql_&export=download",
+      "format": "3MF",
+      "date": 1796595047965
+    },
+    {
+      "title": "Snoopy Doom",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1s5m4hQWK41EfWtui_3OZJltIaW10fuu7",
+      "link": "https://drive.google.com/uc?id=1dZbYE4UPKlmqKK7p8f-pnOt1txZLAfRj&export=download",
+      "format": "3MF",
+      "date": 1796568630414
+    },
+    {
+      "title": "HULK Multipart No-AMS",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fK12PGkoC7JeywdkC1H34D9zA2H8EmXT",
+      "link": "https://drive.google.com/uc?id=1JCuMbKzjOvMv03xQ7aXnJctZy7Kt9UH5&export=download",
+      "format": "ZIP",
+      "date": 1796568621277
+    },
+    {
+      "title": "Robert o Zumbi",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1l3cI4fStKaOpCjtu53HAQqt8QEXPE4Uk",
+      "link": "https://drive.google.com/uc?id=13nrLbPIslkPQVnnCH5mjuDyYkh7pa7KE&export=download",
+      "format": "3MF",
+      "date": 1796568664386
+    },
+    {
+      "title": "spidi+smoking+clean+20+cm",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1k8x5Hg29K0gruPikrRJbb68ceZzgtqWc",
+      "link": "https://drive.google.com/uc?id=1k_-M7JihFz_IpjzLvTom2VHeI7ViECxa&export=download",
+      "format": "3MF",
+      "date": 1796568667977
+    },
+    {
+      "title": "003",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-ITvN0sdlMOs0EApScPbhj6AWYaAEjDN",
+      "link": "https://drive.google.com/uc?id=1yuLDpH6d2v0CqiWOTo8p_4z0axeFUrR2&export=download",
+      "format": "3MF",
+      "date": 1796568682460
+    },
+    {
+      "title": "毁灭博士1.0 18CM 100_",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1F2HNUZ--xWH2RT6edKSAZq9AEPWqWuFP",
+      "link": "https://drive.google.com/uc?id=1-KaKCmEo9lqrWgKvGEOJ8wBBt8YstI0O&export=download",
+      "format": "3MF",
+      "date": 1796568690119
+    },
+    {
+      "title": "kokushibo-demon-slayer-sem-ams-stl3dbr",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Paz-NHty5jmg2hqq-U7aK5VmZu1irmB3",
+      "link": "https://drive.google.com/uc?id=19RJapQaPmQn0PMf4NIs1HEpAJsGt5-Nz&export=download",
+      "format": "ZIP",
+      "date": 1796568708337
+    },
+    {
+      "title": "fleximinicyclop4colorsams-fix-stl3dbr",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1W_G5qKrvTjl0Out5G5qMtbCoDQmGW7Mk",
+      "link": "https://drive.google.com/uc?id=1HASNT3Bf6YFrtxP2eaZfr4iBtHDWp2jC&export=download",
+      "format": "3MF",
+      "date": 1796568754208
+    },
+    {
+      "title": "jason-duval-gta-vi-stl3dbr",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1sFKv94suFc45johzBwwP8xYhMctg9Nn4",
+      "link": "https://drive.google.com/uc?id=1iJtVPuigaVUKi86L8Su96sxZNsYZJ_wh&export=download",
+      "format": "ZIP",
+      "date": 1796568566114
+    },
+    {
+      "title": "DR STRANGE Multipart No-AMS",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1LPYDC5eSOJx8EMWVuLw-JncRibHCY-pD",
+      "link": "https://drive.google.com/uc?id=1vyJecipTE5wmaNQIqPBR8Fgvr3SJW1_Z&export=download",
+      "format": "ZIP",
+      "date": 1796568529960
+    },
+    {
+      "title": "BATMAN WHO LAUGHS Multipart No-AMS",
+      "category": "ACTION FIGURE",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Dbik3Rz9AbT6WB7wGTdRkoMW8x-MPWAp",
+      "link": "https://drive.google.com/uc?id=1a-J-xgq00W_ZRpEBE_Ws73pXxxFLMCNg&export=download",
+      "format": "ZIP",
+      "date": 1796568582116
     },
     {
       "title": "Disney_hercules",
@@ -19369,6 +20265,14 @@
       "date": 1788280513909
     },
     {
+      "title": "arquivos-3d--colecao-8-santinhos-mini--modelos-3",
+      "category": "ITENS RELIGIOSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1HX4NNKD0f8xRY5Ms8L0zQ6mL082_padN",
+      "link": "https://drive.google.com/uc?id=1J9umLDYO_w_K92cUMu2NDNZQtHweJjkD&export=download",
+      "format": "ZIP",
+      "date": 1796568717260
+    },
+    {
       "title": "Mini Jesus Chibi Sentado",
       "category": "ITENS RELIGIOSOS",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=16C4xdA2N6qMMgNMAJDPEh_9asuCZVZRx",
@@ -22257,6 +23161,22 @@
       "date": 1788286117109
     },
     {
+      "title": "MINNIE MOUSE URBAN — CHRISTMAS EDITION",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MDjGWmOEBCPzbjKrHtUUPbyIK-oOFy2_",
+      "link": "https://drive.google.com/uc?id=141dIOlLPzESqIAUEqrH6fnUt3lbjTvZ-&export=download",
+      "format": "ZIP",
+      "date": 1796595044691
+    },
+    {
+      "title": "goldrake-maker-03-stl3dbr",
+      "category": "LOONEY_TUNES",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Y5ghfN7iUBtgk8wKwO56Geh9ZaVWcQ_O",
+      "link": "https://drive.google.com/uc?id=1xrgmHN1ycgCz70J6cYI47Yi4M1pdFqEN&export=download",
+      "format": "3MF",
+      "date": 1796568546543
+    },
+    {
       "title": "DAFFY+DUCK+NO+AMS",
       "category": "LOONEY_TUNES",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=1-WqfD_NB0UeYbU1IY6eZQs6qmymF5zJ7",
@@ -23369,1004 +24289,12 @@
       "date": 1788285263556
     },
     {
-      "title": "Vegeta Super Saiyajin",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1RyzP8Q8QBd_XwvhSbqpWdxWJPTkTmRJh",
-      "link": "https://drive.google.com/uc?id=1rdt1A3blZTby36yLdVYWky6CrQHP8-Qm&export=download",
-      "format": "3MF",
-      "date": 1794789468345
-    },
-    {
-      "title": "Piccolo 40 cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1sQaD9UsQLtEiAIzTQB8uM4LXX5CwlEMe",
-      "link": "https://drive.google.com/uc?id=1LIot515BdOfnzXKbslRu52Gf4OuFOvSP&export=download",
-      "format": "ZIP",
-      "date": 1796152363403
-    },
-    {
-      "title": "Dragon Ball Z - Cell",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1G2J1dtGy7ctPIpskVRdyrrbRcAZJkj19",
-      "link": "https://drive.google.com/uc?id=1pm7yiXhkRXY3QOggCv_IGOzIZ4tgzYVQ&export=download",
-      "format": "ZIP",
-      "date": 1795914668407
-    },
-    {
-      "title": "Dragon Ball Z - Frieza",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1N4n_nN8BaqeLlKyWVVvBWRwTamn14arL",
-      "link": "https://drive.google.com/uc?id=1W57_IZMLdsjEamFx93qNK8JOwf-alaeS&export=download",
-      "format": "ZIP",
-      "date": 1795914657635
-    },
-    {
-      "title": "Dragon Ball Z - Krillin",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1R-xGcHvYwdeuTNd9YHM2FessaDuxG022",
-      "link": "https://drive.google.com/uc?id=1mM3P43EsyE9w4bKMU3Sp1OD7S-ecQWUT&export=download",
-      "format": "ZIP",
-      "date": 1795914691259
-    },
-    {
-      "title": "Dragon Ball Super - TOPPO 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xwNf6yfc2jkfvL9GFul0uXnx_4zG1_sF",
-      "link": "https://drive.google.com/uc?id=19ZUxOsqs-HeUqJHf_dtYcWcKn20MGlI8&export=download",
-      "format": "3MF",
-      "date": 1795914664772
-    },
-    {
-      "title": "Dragon Ball Z - Majin Buu",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-1EXu6TyEin7XL37pFAeHRv4QiHk2sJ7",
-      "link": "https://drive.google.com/uc?id=1KVRCuVrRd8QpvdmD_lmWgj_XYl4f5Qj9&export=download",
-      "format": "ZIP",
-      "date": 1795914671714
-    },
-    {
-      "title": "Dragon Ball Z - Piccolo",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1PyqBgcas0ru70j0DPYPfVlKL0Knb-YeJ",
-      "link": "https://drive.google.com/uc?id=1jF9hSUAfdQdbkFfF50go5ZJ95d7OcPx0&export=download",
-      "format": "3MF",
-      "date": 1788284785466
-    },
-    {
-      "title": "Dragon Ball Z - Vegeta",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=19DVztTwed5pLaADvaAZuis3_oFbv109F",
-      "link": "https://drive.google.com/uc?id=1Nn2qZuU2NRRXqpJRdlUzbI_HbmLsclf6&export=download",
-      "format": "3MF",
-      "date": 1788284823096
-    },
-    {
-      "title": "Dragon Ball - Grande Saiyaman - Son Gohan",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1A7fF48ldMiO6taP2_VV1QZprawD7mFd7",
-      "link": "https://drive.google.com/uc?id=1h2rjAlhrDInHglgUtyTrkcczeNUfWOzm&export=download",
-      "format": "3MF",
-      "date": 1795914732251
-    },
-    {
-      "title": "Dragon Ball - Super Saiyan Blue Gogeta",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1nNUs4yrjvHpGD_-XhfSVD1hXeRuRKzDi",
-      "link": "https://drive.google.com/uc?id=1VkFHoCf9mBOA9RLipfEi7tzpD9k7DmPD&export=download",
-      "format": "ZIP",
-      "date": 1795914652741
-    },
-    {
-      "title": "Dragon Ball - Baby GT 30cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1EV9QjOEYGnYPV4Q--bQhPJLBxof_kWXo",
-      "link": "https://drive.google.com/uc?id=1GSbdwEmXaHAwYpGV91-Z7EWhkIF6QUIU&export=download",
-      "format": "3MF",
-      "date": 1795914724123
-    },
-    {
-      "title": "Dragon Ball - Paikuhan 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1N5VNx2_B6tTeW6Xu2Cst-tAnr8jDJZV9",
-      "link": "https://drive.google.com/uc?id=1wn5vWZh6n0vvwtrxHzdXbxoBcY9cJxQE&export=download",
-      "format": "3MF",
-      "date": 1795914735524
-    },
-    {
-      "title": "Dragon Ball - SUPER BUU MAJIN BUU-GOHAN 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Ohh-lKo3TjyWivW8v9OgsrPcMkl-BvUl",
-      "link": "https://drive.google.com/uc?id=1aCCKsFHWbYnFUd1ImnLF2mRnZP5FDWWk&export=download",
-      "format": "3MF",
-      "date": 1795914739154
-    },
-    {
-      "title": "Goku Ultra Instinct Bambu_stls",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=19FH7Q98ym2UxQmTJNeIrwo8eiifs8aWw",
-      "link": "https://drive.google.com/uc?id=10hTFlgfzdzA6odfSUXB2GhG7WtKB7OgH&export=download",
-      "format": "ZIP",
-      "date": 1795914678826
-    },
-    {
-      "title": "Dragon Ball Z - Androide 17",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=16vnitCf8u43VnN-V66f5HDLzlVTYhmVs",
-      "link": "https://drive.google.com/uc?id=1hXbtKwYk9kfG7oZ4YvhTSdFSk92uLcc2&export=download",
-      "format": "3MF",
-      "date": 1795914660782
-    },
-    {
-      "title": "Mini Goku Sentado",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1eM7gIwiRJNCXNqyalSfrQoJTrp8kx1MJ",
-      "link": "https://drive.google.com/uc?id=1rR684YN9Tvr8GQa-4dRb4oiXn2cKMW5k&export=download",
-      "format": "ZIP",
-      "date": 1795914710892
-    },
-    {
-      "title": "Mini Piccolo Sentado",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=14jY7zqCHI7fm4c9x2Usb8yrpqQ8m2kCj",
-      "link": "https://drive.google.com/uc?id=1VDYHvc09_B8bOXs5Yp1SdTzsDbMW5TLm&export=download",
-      "format": "ZIP",
-      "date": 1795914695840
-    },
-    {
-      "title": "Mini Vegeta Sentado",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1v5QjMl9zyXDKEoZYdxrCR-3swuvOBLtU",
-      "link": "https://drive.google.com/uc?id=161hGndCY_Gf_pmS2nqpQcG09JdcbHoOv&export=download",
-      "format": "ZIP",
-      "date": 1795914716776
-    },
-    {
-      "title": "Templo do Olho de Sanshi 19cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1VLRXy-ZYdl3Ba1cpgKvMKFEhY_h8uw7A",
-      "link": "https://drive.google.com/uc?id=14x4BSHhYEaSk-3Ut2-aCwSQjhtNlREX2&export=download",
-      "format": "3MF",
-      "date": 1795914720235
-    },
-    {
-      "title": "BABY VEGETA Multipart No-AMS Low Poly",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1uXN8yv-T667QkZQsIslpEXKVwERUnfVb",
-      "link": "https://drive.google.com/uc?id=1ufVxHvgbeAHEOEiconaj3rMuS6W9-4C8&export=download",
-      "format": "ZIP",
-      "date": 1795914704832
-    },
-    {
-      "title": "pan-dragon-ball-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1s7AZ4Ur4F3hRlDRqAFdeEUAw8k5nq1P1",
-      "link": "https://drive.google.com/uc?id=14YGlEtb8aWZvJPNDoSpKF4m8U6muyIuS&export=download",
-      "format": "3MF",
-      "date": 1795437150958
-    },
-    {
-      "title": "Goku SSJ4 Azu 30cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-WXFXpvKtabeY6ig1Dh7fDssJ-_4JzrX",
-      "link": "https://drive.google.com/uc?id=1OTL-4UDEblgGzbFE4NYWigyWqyV1q3vP&export=download",
-      "format": "3MF",
-      "date": 1792766228409
-    },
-    {
-      "title": "Bardock Multipart No-AMS",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=118mqvrTkmBb_G8Y0lxVk2ruGTOnmbD5T",
-      "link": "https://drive.google.com/uc?id=1E0fnsG0rrR9RhJc7cQ8yTGlNWNFqMUnA&export=download",
-      "format": "ZIP",
-      "date": 1794781796876
-    },
-    {
-      "title": "future_gohan_fan_art_no_ams_multiparts_3mf_dragon_b20261103_1_s5uy4p",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1_bavUge5Dk2tPiI59UII-0UasubSiG9v",
-      "link": "https://drive.google.com/uc?id=11BZ5zWR2IsfQfke54ToLnbFXT-T2SIV2&export=download",
-      "format": "ZIP",
-      "date": 1794769320287
-    },
-    {
-      "title": "Gohan Piccolo Outfit Multipart No-AMS",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jET673R6393je4_mFC5NRT022f4lJ7Pn",
-      "link": "https://drive.google.com/uc?id=1D-2-UxWpn3Q9yw06QWyr2EaqS-WYlWos&export=download",
-      "format": "ZIP",
-      "date": 1794769328839
-    },
-    {
-      "title": "Broly Multipart No-AMS",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1HrWc98X_F6gZDzYlxk4vftnzqJkA64mi",
-      "link": "https://drive.google.com/uc?id=1_-9eCN5ZQCQd9nvucbmxvNgHVddCmrpZ&export=download",
-      "format": "ZIP",
-      "date": 1794769308953
-    },
-    {
-      "title": "Flexi Town Super Buu",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1FD5V7zh3QHMOwgbMAyQ6axPHoAx6r718",
-      "link": "https://drive.google.com/uc?id=1PeQiYsr0W9sSEZeKkXdBwIELlz9TO0f1&export=download",
-      "format": "3MF",
-      "date": 1794769333665
-    },
-    {
-      "title": "wukong拆件+",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MLtssQNvtlHw3EFMMpYOHsl_AZxgaNO3",
-      "link": "https://drive.google.com/uc?id=1iN3F1sLhAvspTy_d0omnDkexXUCVnjBK&export=download",
-      "format": "3MF",
-      "date": 1794259626371
-    },
-    {
-      "title": "Dragon Ball - Jiren 28cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1oLhhFuqmzwQHveBG-r96NPeEPGm9kh4v",
-      "link": "https://drive.google.com/uc?id=1jMQlojqcq5_Z1FfZy5owfa5H8dIJqqNV&export=download",
-      "format": "ZIP",
-      "date": 1794186991160
-    },
-    {
-      "title": "Dragon Ball - Piccolo Daimao 21cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MFD7yGhocBNUg_E27FYaMpnEa-xQku5h",
-      "link": "https://drive.google.com/uc?id=1bcdRbEc-hAWIW2bdNzuaXlhkX18twSn0&export=download",
-      "format": "3MF",
-      "date": 1794187002252
-    },
-    {
-      "title": "Dragon Ball - Toppo 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1KlafKPzdVWFgX8m3ZFYb1yB4H-cARTt2",
-      "link": "https://drive.google.com/uc?id=1OCOSW-5zOsIb29azrintB2Vz15VSZWWg&export=download",
-      "format": "3MF",
-      "date": 1794187008824
-    },
-    {
-      "title": "50cm-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1lawH6l9AiGa57792ttxyT1iegGc9nF1K",
-      "link": "https://drive.google.com/uc?id=1Wst2haKnoOzNQ1FddnDc5LTCuPxubUgv&export=download",
-      "format": "3MF",
-      "date": 1794187351606
-    },
-    {
-      "title": "bulma-anime--figura-impressa-em-3d-de-multiplas-",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1zdJAYYJrk8ev7rVqN7IGThijT_Lpi6uo",
-      "link": "https://drive.google.com/uc?id=1L2PIRAdGbwBCpT3a-Nej_nkj97Ny74rZ&export=download",
-      "format": "3MF",
-      "date": 1794008962924
-    },
-    {
-      "title": "Dragon Ball - Freezer Black 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1GqEbbQ23sAgSkovx6XeXeyvrNE_LallP",
-      "link": "https://drive.google.com/uc?id=1jXZPmSMiQxT4exx2Wr5hYIfGmHOfONbV&export=download",
-      "format": "3MF",
-      "date": 1794009031715
-    },
-    {
-      "title": "Dragon Ball - Trunks do Futuro 22cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Pj7Povvf9BevePcLfUlneGF9jb4XZY3j",
-      "link": "https://drive.google.com/uc?id=1-QVTzJJHIQMYq8If65zBBBG-1GB79w3W&export=download",
-      "format": "3MF",
-      "date": 1794008867681
-    },
-    {
-      "title": "Dragon Ball - Pan 27cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1QDiUfMzI1XK4e_1N7f4ULbkJAvE4Bk10",
-      "link": "https://drive.google.com/uc?id=1ueCnf_58n80EOHQQEFKIjIEq0MIJZdZk&export=download",
-      "format": "3MF",
-      "date": 1794008905092
-    },
-    {
-      "title": "Dragon Ball - Gotenks 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1PQvoYZaUANBa-RxOHrQ87LywaxwizBrF",
-      "link": "https://drive.google.com/uc?id=1XRvvioua1H8VHngPterXERL8C1jYWSEM&export=download",
-      "format": "3MF",
-      "date": 1794009065723
-    },
-    {
-      "title": "chi-chi-uniforme-de-batalha-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1KFzneHcRtUcT-AZA4HOz3Db3hGDDMvLh",
-      "link": "https://drive.google.com/uc?id=12sgC8-quUySPveDahMEduKifTmoe8l4O&export=download",
-      "format": "3MF",
-      "date": 1793999351517
-    },
-    {
-      "title": "gohan-beast-fan-art-no-ams-multiparts-3mf-dragon",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=12RBJ_d4tG1sX2RzmikS9n78-cqtA8wO1",
-      "link": "https://drive.google.com/uc?id=1KCBsxmOj4ZJ0kC6YTE8Bmqkbu-0EsE0k&export=download",
-      "format": "ZIP",
-      "date": 1793900890593
-    },
-    {
-      "title": "LALALAND_Oozaru- Great Ape Vegeta",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=199Ltqsc5-vKAm4A1oNaI7gTaPeyzM23F",
-      "link": "https://drive.google.com/uc?id=1MSxeJQVzO9ybkGF_22R3GBf0HGIMimW4&export=download",
-      "format": "3MF",
-      "date": 1793915328941
-    },
-    {
-      "title": "Jiren_Anime_Figure_No_AMS_Multicolor_3D_Print",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1RyXqRwqOgauTE7FlWHAHgs2ZMqVmyi1e",
-      "link": "https://drive.google.com/uc?id=1qe5WDhe0yik8q7FbrQuCFiQVystlK6Yh&export=download",
-      "format": "3MF",
-      "date": 1793627932224
-    },
-    {
-      "title": "majin-buu-urban-multiparts-3mf20260205-1-s806d",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1L6w0XzHlHtTwXAtHYPi3tmoz5tC3K2nt",
-      "link": "https://drive.google.com/uc?id=1ImFdqp_qaF52UubcHVXPe__4R7yDbLs3&export=download",
-      "format": "ZIP",
-      "date": 1793629662538
-    },
-    {
-      "title": "Goku (Yardrat version) 36 cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1EqWPAdARLXsdtJGSLu3geN19C9yV6ZVC",
-      "link": "https://drive.google.com/uc?id=1ynDwfUlxYa2emH7qBg4RCZMzyoLe_kdC&export=download",
-      "format": "ZIP",
-      "date": 1793563319203
-    },
-    {
-      "title": "Whis",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cDtRUpruzoKqmR9QjrqmLoe97HRMF6VS",
-      "link": "https://drive.google.com/uc?id=1nDrH1-oZETPvykXUPjpQKLeREvGfEYUa&export=download",
-      "format": "ZIP",
-      "date": 1793378655007
-    },
-    {
-      "title": "Dragon Ball - Android 17 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xjRA5AWkSo9pIUqI18VEOa0lj_5Lmsza",
-      "link": "https://drive.google.com/uc?id=1SwKpDixy1YK8KZ8cZ1zNxXJbMS-GGS9-&export=download",
-      "format": "3MF",
-      "date": 1792955791186
-    },
-    {
-      "title": "Dragon Ball - Pequeno Goku 20cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=14jNKWIU3a9NbWJ6GGGeI0coKRPUbirX8",
-      "link": "https://drive.google.com/uc?id=1fXdZnODlQWJVdscDHKIDK7PKjAopbIdi&export=download",
-      "format": "3MF",
-      "date": 1792955794284
-    },
-    {
-      "title": "Dragon Ball - Vegeta SSJ4 (Daima) 56,5cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=12J8QXCfLp_cG4TLHGqUm1Zoo93Ff9CSs",
-      "link": "https://drive.google.com/uc?id=1tViwjdkzxizcvf0DWDdcAyAFOEmmE4ht&export=download",
-      "format": "3MF",
-      "date": 1792955802124
-    },
-    {
-      "title": "Dragon Ball -- Androide 18",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1K3coNisy649gIh7Z92GwDhz-8ukTUg9A",
-      "link": "https://drive.google.com/uc?id=10e8UxJeQPGQrVH62ZjvBU__FINChfVGT&export=download",
-      "format": "3MF",
-      "date": 1792955787205
-    },
-    {
-      "title": "Dragon Ball Z – Cooler 20cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1YZudhsPlBLmgBC6vGENAC3Hae8dMuB7t",
-      "link": "https://drive.google.com/uc?id=15BbsirpEbmL4ozEou2hjH6YZFXDMuS7s&export=download",
-      "format": "3MF",
-      "date": 1792955784179
-    },
-    {
-      "title": "@avante3d_Golden_Frieza_Knitted_Multipart",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=17wzZ5V0iKyAJcufqs0eJP6GvCqNfYazB",
-      "link": "https://drive.google.com/uc?id=1sNixt95RpAp71_RoBqTTX7dKURdS2lAa&export=download",
-      "format": "3MF",
-      "date": 1792778633780
-    },
-    {
-      "title": "@avante3d_Piccolo_Knitted_Multipart",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1NchnLaVI7FkkAAv6pfCoTcm2BvFh5UGp",
-      "link": "https://drive.google.com/uc?id=1qbIm_TMEtGQSK5sZS3HQnULgcXSP94UF&export=download",
-      "format": "3MF",
-      "date": 1792778615993
-    },
-    {
-      "title": "stl-hub--dragon-ball-z-a01d89e1e44a4a12b6be14e81",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Fvd_wH7uWsk1J0DxBKZCZua4XO5c7UiX",
-      "link": "https://drive.google.com/uc?id=1_ypASmvTnQg5KaOL3-ZK_rwgpk9LRPEg&export=download",
-      "format": "ZIP",
-      "date": 1792786708105
-    },
-    {
-      "title": "@avante3d_Kid Buu crochet",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11ko2Mzz6Y25350zUcb_rL3YLQM0PIvPP",
-      "link": "https://drive.google.com/uc?id=1ZGCRafnZaKDU5VTAEe9p1mDjV2CLh_pD&export=download",
-      "format": "3MF",
-      "date": 1792756484291
-    },
-    {
-      "title": "PROTO_9_FRIEZA",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=12Nnyx1bHtOUYJMIJtcxzEjkKqtVpSTHc",
-      "link": "https://drive.google.com/uc?id=1xXPmFExJReBOC50ed8gauEo2Iwvvaitr&export=download",
-      "format": "ZIP",
-      "date": 1792692036890
-    },
-    {
-      "title": "trunks",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mchrjS3XTJ31CXJ7OlNFbN3iEOQRYApb",
-      "link": "https://drive.google.com/uc?id=18GUtzaEmhG8Cl8KnEywWQ40p59JATqws&export=download",
-      "format": "3MF",
-      "date": 1788285038044
-    },
-    {
-      "title": "majinboo-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1bdro_jTWFlE6hx_AuGTy5ILbBAjyXJuV",
-      "link": "https://drive.google.com/uc?id=1e2-N4G3b1RotPoSuGAzNB7ThY3xUAeYV&export=download",
-      "format": "ZIP",
-      "date": 1792632545029
-    },
-    {
-      "title": "Lucas Perez - Kaio-shin del Sur",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Q6766OtRyylfrPjE8g4W8b8hL6A7MmZF",
-      "link": "https://drive.google.com/uc?id=1_EA2y5MbRuLmdTmcE_QEalMz7nzrJfCD&export=download",
-      "format": "RAR",
-      "date": 1792632650776
-    },
-    {
-      "title": "Lucas Perez Studio – Cell Max",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rmVIpc44DQsS1o1S6inQ0hjh_2NWKani",
-      "link": "https://drive.google.com/uc?id=1ArWQCc3O8BsEc-JD80zGhDPoA5NVWN_k&export=download",
-      "format": "RAR",
-      "date": 1792632671755
-    },
-    {
-      "title": "Lucas Perez Studio - 2024-10 - Piccolo fix",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1z3ZbW_PCWo0xXtTf7bG1-HEP2lqFTR0u",
-      "link": "https://drive.google.com/uc?id=1gjXU41xKF1jeTTTgYW4ViouywdKeAqKQ&export=download",
-      "format": "ZIP",
-      "date": 1792632615616
-    },
-    {
-      "title": "North Kaio",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1p3vTEXtsx_C9uBq-8dzM8864rlJ8GsxI",
-      "link": "https://drive.google.com/uc?id=18YW_dQc6vecX28WusMo1WCPwpJi2YBWo&export=download",
-      "format": "ZIP",
-      "date": 1792632628789
-    },
-    {
-      "title": "Dragon Ball GT - Goku 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rraHNNPg_sc2rtO6515RhMKOCss_7SJM",
-      "link": "https://drive.google.com/uc?id=10i35Wi-fc9ySGoNlx-eX-fCvIdHjFWQ9&export=download",
-      "format": "3MF",
-      "date": 1792609412290
-    },
-    {
-      "title": "Dragon Ball Z - Android 16 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1APwsCFxbTonincjEprumnxInb6S-GZRk",
-      "link": "https://drive.google.com/uc?id=1fs2iZ6nUmyWmaP9AxLXHPbS7RhzgUoDK&export=download",
-      "format": "3MF",
-      "date": 1792426617508
-    },
-    {
-      "title": "Dragon Ball - Androide 13 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1_p2IlJEmi_fn34DQ4nwkscyj5Sr2m0t7",
-      "link": "https://drive.google.com/uc?id=1m9Z3k5ukpRuezBsYAjBqVVnjCRB71SB1&export=download",
-      "format": "3MF",
-      "date": 1792426712819
-    },
-    {
-      "title": "shenlong",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1UDMwOE-3wC5Zi1f2Gszu8V60VZO1RnPq",
-      "link": "https://drive.google.com/uc?id=1AdiKvsPiXE0TLgWwC9xUpVV1m6pLtFz5&export=download",
-      "format": "3MF",
-      "date": 1792330716882
-    },
-    {
-      "title": "STL files(3)",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=13XSXZvaCutwlW8fhMtzIFzPHHSiVJpxM",
-      "link": "https://drive.google.com/uc?id=1uxe9Wh3E5tdot0zG5uB4UKyhHmiEpE0c&export=download",
-      "format": "RAR",
-      "date": 1792327481343
-    },
-    {
-      "title": "STL files(1)",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cCfhu77Poq6NUj3drsw1ORCCFsot5yLl",
-      "link": "https://drive.google.com/uc?id=1O8aqqYDQh6eA0EQohYicCrVD3MuttrN8&export=download",
-      "format": "RAR",
-      "date": 1792283808441
-    },
-    {
-      "title": "STL files",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1-kAO97gVpYlH0a4M6wgMTumMJi3fdpC5",
-      "link": "https://drive.google.com/uc?id=1P9g4MqMjOK0BUIo69DivD-c2d-ANnMOf&export=download",
-      "format": "RAR",
-      "date": 1792283628325
-    },
-    {
-      "title": "Dragon Ball - Goku Super Saiyajin 4",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1tMr0-ZC3TwTKZlFJflWKeOT5xlMwByM3",
-      "link": "https://drive.google.com/uc?id=1deHq_tebuvVakwsW49z9ow3IPSbPq95-&export=download",
-      "format": "ZIP",
-      "date": 1792088725562
-    },
-    {
-      "title": "Dragon Ball - Android 18",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1zH_30ctdTOsSWHAhBvbslKFcZGDBWYZN",
-      "link": "https://drive.google.com/uc?id=1V6ucfyKlIYMa-M3vQTjKYf5uCiOpEcw5&export=download",
-      "format": "ZIP",
-      "date": 1792088731962
-    },
-    {
-      "title": "Master+Roshi+3Dv2",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cdRkj67KPxHhuBLUxQuBV48-H6ZX-odP",
-      "link": "https://drive.google.com/uc?id=1qaPcGorNsvRAVAasqV-jod86mMV26hMc&export=download",
-      "format": "3MF",
-      "date": 1791413303432
-    },
-    {
-      "title": "ozaru-fan-art-no-ams-multipart-dragon-ball-stl3d",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1GuHmiVFBvWMnJ4rjltby1vsmou9KATvl",
-      "link": "https://drive.google.com/uc?id=1VzWxkV4IN0TuUqRDAjj6rDpDjk-H-5bz&export=download",
-      "format": "ZIP",
-      "date": 1791249164473
-    },
-    {
-      "title": "000_t.me_@o3DLab_",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=19AOJStgZW0U5fuVhik1KZq57QzZA4eSn",
-      "link": "https://drive.google.com/uc?id=1mhliGNLOyouOSLdhni5192wn4qfeGy__&export=download",
-      "format": "3MF",
-      "date": 1790944878542
-    },
-    {
-      "title": "android-18-urban-vibes-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1BwGd0t0q8dQTDE4SWlDUbM-p8XHC0-5z",
-      "link": "https://drive.google.com/uc?id=11y8mcYNDXOSIRB8SdVj3lAPENj7Oo11T&export=download",
-      "format": "ZIP",
-      "date": 1790687124953
-    },
-    {
-      "title": "Dragon Ball - Tien Shinhan 20cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1i8DYdChavHeh1QCdgzHegJsvKNGqmUcC",
-      "link": "https://drive.google.com/uc?id=1J5haJKqofvBcICZ20F3QG-vsdCsFEk4U&export=download",
-      "format": "3MF",
-      "date": 1790618495049
-    },
-    {
-      "title": "Dragon Ball - Urban Vegeta - Streetwear",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1cytg84WHYSdN6X2qHqoUB0kzkT8RUzc6",
-      "link": "https://drive.google.com/uc?id=1ya_g6UURCWMI0utmRzq98TEHTq7Qiusg&export=download",
-      "format": "3MF",
-      "date": 1790618503616
-    },
-    {
-      "title": "Dragon Ball - Super Saiyan 4 Vegeta",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1UBhBRaKcR_Jenqdt9_Xn9_4CnyhY_AEv",
-      "link": "https://drive.google.com/uc?id=1kyGDFclixRTd3SMsSDJahmqtOelrklnu&export=download",
-      "format": "3MF",
-      "date": 1790618500433
-    },
-    {
-      "title": "Dragon Ball - Golden Cooler_45cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1wIP6Wv9Ltt01GJAeHmJvyS89iA3ZB1us",
-      "link": "https://drive.google.com/uc?id=15E3D8PALw7IWPOpnBE0BoFyxyABYzSfV&export=download",
-      "format": "3MF",
-      "date": 1790612618524
-    },
-    {
-      "title": "Dragon Ball - Goku Super Saiyajin",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1VDil_Mo6bJKEA40c75xhN8x1uRwm4bAJ",
-      "link": "https://drive.google.com/uc?id=1K_VRtaaxPAqLYWnj7ilxnLVkCnjEtR7m&export=download",
-      "format": "3MF",
-      "date": 1790612284181
-    },
-    {
-      "title": "Dragon Ball - Goku SSJ3 Urbano",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1DN_uSSpb2MFZ9Vyuj8_a-UctMpwTak-f",
-      "link": "https://drive.google.com/uc?id=1SxtF76xy8vqPVfmm8QHgvBBaFPDJalJJ&export=download",
-      "format": "3MF",
-      "date": 1790612279640
-    },
-    {
-      "title": "Beerus+The+Destroyer 56cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1a_trhLHdZOEjZBOKJoKH7CMAaCRAfQbc",
-      "link": "https://drive.google.com/uc?id=18DvTyE7qJbn64WvVdbdCGROMbTCWPHC8&export=download",
-      "format": "3MF",
-      "date": 1789994034634
-    },
-    {
-      "title": "KID GOKU - LUCAS PEREZ",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=13b4Nn-IGXonKF42sWklNEqQ0KxMEJyUQ",
-      "link": "https://drive.google.com/uc?id=1n_mX-lIjAoPlFtG7f55U0WL2E8NnRNim&export=download",
-      "format": "RAR",
-      "date": 1789956096497
-    },
-    {
-      "title": "DIORAMA LUNCH",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1SVqIEbWokeB0BlkBZBOUg0oRpvkxQXO_",
-      "link": "https://drive.google.com/uc?id=1lS--8wkPn-fV2bVWeDl7sjncjj1Yfxvm&export=download",
-      "format": "RAR",
-      "date": 1789956159843
-    },
-    {
-      "title": "ACIENT GOKU",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1WY8mNF7-L3iDa1skvnBGy9939Kvf8t8I",
-      "link": "https://drive.google.com/uc?id=1lxh6LaFeMa0pS8QrTgubDJvI2PFswREZ&export=download",
-      "format": "RAR",
-      "date": 1789956230416
-    },
-    {
-      "title": "Jiren",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1JPEhJgu5velR6X7Tny9Z8gX1FA8dfABv",
-      "link": "https://drive.google.com/uc?id=12B-QIfbnJIJn2C7jpMOmYN6K0ObOnxxp&export=download",
-      "format": "ZIP",
-      "date": 1789924777021
-    },
-    {
-      "title": "Goku + Base",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1DdkospURVEHlTh7FJMfXzNDVYF5pQ9i7",
-      "link": "https://drive.google.com/uc?id=1Qyt1Un6ZwIkVB8HPBF4Jtqz7NvRup5uY&export=download",
-      "format": "3MF",
-      "date": 1789664085169
-    },
-    {
-      "title": "Black Goku Fan Art 35cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xBSKd_tB7ZGPmFILE8IxYhzG_79xbjsC",
-      "link": "https://drive.google.com/uc?id=11jI5at1d1U9-FbrjqTZYvpaGe9yckeb6&export=download",
-      "format": "3MF",
-      "date": 1789443158441
-    },
-    {
-      "title": "Jiren - 59cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1biz5-m6U-TIqXyE0RZrIIsqDCZZD2dwQ",
-      "link": "https://drive.google.com/uc?id=1-gBniPwO6qIdvxzIsHl4z9PueqmvzFCo&export=download",
-      "format": "3MF",
-      "date": 1788284938581
-    },
-    {
-      "title": "Majin boo",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1SSf_cardGWT1yLLFIHXjxPliy10XvuOm",
-      "link": "https://drive.google.com/uc?id=1j8Niyyt5ioWAnKHDyPXBDk4gll5WwQ_-&export=download",
-      "format": "ZIP",
-      "date": 1788284945514
-    },
-    {
-      "title": "Black_Frieza_485mm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=17X4cbvUV15HMTYuJY9ukLe6gOm4788kY",
-      "link": "https://drive.google.com/uc?id=19EABnpjBjdBCZAkQ4kfeJCmw61_D7A78&export=download",
-      "format": "3MF",
-      "date": 1788284700337
-    },
-    {
-      "title": "Piccolo",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1dC7psdWj1B8ebOeYz6sQqekYvWgENLaZ",
-      "link": "https://drive.google.com/uc?id=1QZDCcytMITKCbNrjyDNTd74DAJEUPP9_&export=download",
-      "format": "3MF",
-      "date": 1788285013657
-    },
-    {
-      "title": "Piccolo Fan Art (No Ams-Multipart) Dragon Bal",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=10c2FyNkn8kW_2ujDpu0T2fcZ0JavW-FS",
-      "link": "https://drive.google.com/uc?id=1MBzrmlVR75oZGW9hZipIofdHrerFk3eY&export=download",
-      "format": "ZIP",
-      "date": 1788285006818
-    },
-    {
-      "title": "no-21-25cm-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1bwZEY-6oQGc3JaMERxuyFNiIelIEbjM8",
-      "link": "https://drive.google.com/uc?id=1CFzeoVlgRUzvfMtAYuphF6rlxZ6nsN5Y&export=download",
-      "format": "3MF",
-      "date": 1788284991180
-    },
-    {
-      "title": "Bills",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1C-JeiPJeQ1kCFOUqL0XusXGJLeg4d2g4",
-      "link": "https://drive.google.com/uc?id=1zUGkfNAOeetLoqGYy9COaaPAive8ezbj&export=download",
-      "format": "ZIP",
-      "date": 1788284691413
-    },
-    {
-      "title": "Goku Black",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1UOgRFd1FRLPXnFNtNsuSpMeMUSXKvmRJ",
-      "link": "https://drive.google.com/uc?id=1I6hFiKDIzni9droA6C-AZOzoTJM4R6iG&export=download",
-      "format": "ZIP",
-      "date": 1788284865644
-    },
-    {
-      "title": "Gothenks",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mVYuz3ZYuUDDcQAS-26ftXYKTZFdYE7r",
-      "link": "https://drive.google.com/uc?id=1EyjrrxqvoUxdRJy07zsQaI06Yb_nGMCw&export=download",
-      "format": "ZIP",
-      "date": 1788284931385
-    },
-    {
-      "title": "son-goku-urban-vibes-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=19Lm97D9CM2TzzYxkrW4TGk7nJayqBF3m",
-      "link": "https://drive.google.com/uc?id=1Rsq7wymS4hJ4dxgzulPcXgjads7yALoS&export=download",
-      "format": "ZIP",
-      "date": 1788285032062
-    },
-    {
-      "title": "majin-buu-urban-vibes-stl3dbr",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jhQOerrSX4I1gmwORkIlnapT7MUylMdk",
-      "link": "https://drive.google.com/uc?id=1dCBrKI383AUpanKIwa7noQf8RwU0QqMK&export=download",
-      "format": "ZIP",
-      "date": 1788284971822
-    },
-    {
-      "title": "vegito",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1C64DBIZAdFMAg6pX0CTrAOpnPgSpvcyN",
-      "link": "https://drive.google.com/uc?id=1XlWQET_lok_O34Gxlx4VEihrD-8kbl4d&export=download",
-      "format": "3MF",
-      "date": 1788285100043
-    },
-    {
-      "title": "gogeta",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1vU_w52p-QgopXDJqHhe-uxEFefLs1Wav",
-      "link": "https://drive.google.com/uc?id=17KcpwGhNdN3fmnNSr1ACH1EiE5NKVPSF&export=download",
-      "format": "3MF",
-      "date": 1788284859131
-    },
-    {
-      "title": "goku",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
-      "link": "https://drive.google.com/uc?id=1LX-1Rpr2d8dXWYafadG5AlueAw-Z3emQ&export=download",
-      "format": "3MF",
-      "date": 1788284900394
-    },
-    {
-      "title": "vegeta",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1QhqPmLmXFmJ8LbtqyemNZRJlpz12RGBd",
-      "link": "https://drive.google.com/uc?id=1liqZ1Fp8GkLbF9TwmohKaFvqxKmewtYQ&export=download",
-      "format": "ZIP",
-      "date": 1788285078944
-    },
-    {
-      "title": "Vegeta_22CM",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1H5f1aixRNCpXwiJAqqbQe93j7VNLL0l5",
-      "link": "https://drive.google.com/uc?id=1qrAbFdVFPB8Vu4CqUQYo_lLD6c5CK4Ox&export=download",
-      "format": "3MF",
-      "date": 1788285085534
-    },
-    {
-      "title": "Goku_22CM",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1n7Uw45mat-5PjHEl5TB5ckJ7BJa1zZo2",
-      "link": "https://drive.google.com/uc?id=1i3rRM7qfB_AvkfYnfiHTkuHOkEhgrghv&export=download",
-      "format": "3MF",
-      "date": 1788284908321
-    },
-    {
-      "title": "Vegeta Urban",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mtPqYn_EkiQ4MYABPfhOqsjk5kD3bmyU",
-      "link": "https://drive.google.com/uc?id=1jjZZbOrujHifaFQOiVzYHnom992F_FWZ&export=download",
-      "format": "ZIP",
-      "date": 1788285055806
-    },
-    {
-      "title": "Dragon Ball Z - Kuririn",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1uCrOxEh8RV9GJx-PBHEDcgQg4RIRawt-",
-      "link": "https://drive.google.com/uc?id=1wkNhxwUY4A0FPIbTNMPbARnaibEsfTMA&export=download",
-      "format": "3MF",
-      "date": 1788284776327
-    },
-    {
-      "title": "Dragon Ball Z - Goku",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1lvEGIfqM1Cje2Xuu14WHgpBCqVJvzfd5",
-      "link": "https://drive.google.com/uc?id=1jnc6NQNJueGG_-e5tUnU640H7OX6Gltr&export=download",
-      "format": "3MF",
-      "date": 1788284769545
-    },
-    {
-      "title": "Dragon Ball Z - Gohan",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=114CeNntk4ZJ42cW6lwX2V-ibvv74D_wF",
-      "link": "https://drive.google.com/uc?id=1fmpVff3km3JxfK_-oJkwNLn3hp0xTebK&export=download",
-      "format": "3MF",
-      "date": 1788284758679
-    },
-    {
-      "title": "Dragon Ball Z - Trunks do Futuro",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=14iCh0MD_tGGBdwP4_QxlAv98brJm-Yif",
-      "link": "https://drive.google.com/uc?id=1wDTSVySVI95MlqzZg5Mg_F7wkhis2_9g&export=download",
-      "format": "3MF",
-      "date": 1788284813962
-    },
-    {
-      "title": "Dragon Ball Z - Tien Shinhan",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Zgetgie7o6F4HzhY87E50vaQ4ofbz_Cz",
-      "link": "https://drive.google.com/uc?id=1oDq8pAvUDrffMPPEYilUJJOr1PUEuViA&export=download",
-      "format": "3MF",
-      "date": 1788284797779
-    },
-    {
-      "title": "Dragon Ball - Broly SSJ Lendário",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1x994LAnXYiPP5Qu8UyLHdnqDuHFs_-ag",
-      "link": "https://drive.google.com/uc?id=1RubUnEGk4Z6y8FVUHBnOBGneVT_eIws2&export=download",
-      "format": "3MF",
-      "date": 1788284716857
-    },
-    {
-      "title": "Dragon Ball - Muten Roshi",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1dP68SXaCLhkYgAvQOZ_o6s5ef1LVM5os",
-      "link": "https://drive.google.com/uc?id=1S1_Mg7XGxrMgOaTghB5uoDlGlgN0a-8A&export=download",
-      "format": "3MF",
-      "date": 1788284732638
-    },
-    {
-      "title": "Dragon Ball - Majin Buu 25cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1Ds-yFmBUmHk-6b8FpIKonCsRI0TtGfUk",
-      "link": "https://drive.google.com/uc?id=1y_HwTGoSyKmr5yP72j-saee2SThM0Fts&export=download",
-      "format": "3MF",
-      "date": 1788284721961
-    },
-    {
-      "title": "Dragon Ball - Piccolo",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1MFD7yGhocBNUg_E27FYaMpnEa-xQku5h",
-      "link": "https://drive.google.com/uc?id=15_NCWYQA6GA6SL5IrHXT2iQPk2WuoIyx&export=download",
-      "format": "3MF",
-      "date": 1788284743360
-    },
-    {
-      "title": "Frieza - 43cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1mEq9WNkRqkAGtRvl4lH9v7s0sfRrZadL",
-      "link": "https://drive.google.com/uc?id=1AXvq-QZ19axeFfeyPZ0ZMaPuRw40LzfX&export=download",
-      "format": "3MF",
-      "date": 1788284836700
-    },
-    {
-      "title": "Frieza Black - 45cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1uP5XbXxSU5y5_lXe54VaQ4SyVJzgCTJ7",
-      "link": "https://drive.google.com/uc?id=1HTj6D0SJuIktAYHxmVjVcFuBnKBMqRyM&export=download",
-      "format": "3MF",
-      "date": 1788284843636
-    },
-    {
-      "title": "Frieza Golden 45cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=139kru3YwxWs1oWySLcnaqV040YrBrhU2",
-      "link": "https://drive.google.com/uc?id=1DbDHzBYJGk5YGSRyjb7kLZIpU_p9d3bJ&export=download",
-      "format": "3MF",
-      "date": 1788284852420
-    },
-    {
-      "title": "Perfect Cell - 68cm",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1ZEmatmEg7e-OLOpK-C4QtNxPhE2-utop",
-      "link": "https://drive.google.com/uc?id=1QYWCIkePvBZ7MvKGDWalxCXvtY08yyiQ&export=download",
-      "format": "3MF",
-      "date": 1788284998029
-    },
-    {
-      "title": "Goku SSJ4",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1fG5sLTy6Iyjk9hMztWiCC2zh1O1iywIT",
-      "link": "https://drive.google.com/uc?id=1DmkrkrRqAooUUbnhsdhNyoDVZXT_XKo8&export=download",
-      "format": "3MF",
-      "date": 1788284879087
-    },
-    {
-      "title": "FINAL_Goku_SSJ4_Blue+MK",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=19-YwBStLoJ7IBDtBF7rUwBCfzZ22xj9H",
-      "link": "https://drive.google.com/uc?id=1Qc3iqNp9OFo2k99KZv9eCXiVOEBN0w4R&export=download",
-      "format": "3MF",
-      "date": 1788284828865
-    },
-    {
-      "title": "goku+no+ams+bambu",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1B7Aij-X08O46qxlk9l_XIt-RwhdaHPDQ",
-      "link": "https://drive.google.com/uc?id=1U_TCFNwZ3-rkbyAR6cvP9pewWstAdTGq&export=download",
-      "format": "3MF",
-      "date": 1788284893436
-    },
-    {
-      "title": "Goku Posição Limite de Ruptura",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
-      "link": "https://drive.google.com/uc?id=1Hf75Feb7XC8iuKfSBvSMWX1vMwokt_H9&export=download",
-      "format": "3MF",
-      "date": 1788284871273
-    },
-    {
-      "title": "mario-goku-fan-art-no-ams-multiparts-3mf20260505-1-slnqq4",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1bc6n-C76bOaclHCW69i5A19hqzoJJ8MG",
-      "link": "https://drive.google.com/uc?id=10RvzlLVcuti8XmletNffG2v9IxnZw16t&export=download",
-      "format": "ZIP",
-      "date": 1788284985536
-    },
-    {
-      "title": "Goku+kid+",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
-      "link": "https://drive.google.com/uc?id=1plSQMxo5JgJv7cHeescNHHc959xb0Muf&export=download",
-      "format": "3MF",
-      "date": 1788284887142
-    },
-    {
-      "title": "Goku_kid_",
-      "category": "GOKU",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=11Z6g_-J6uSc3WrTIdMSGJBDtAFXGmC_O",
-      "link": "https://drive.google.com/uc?id=1S_9gKyyj6AneqIi67Rkp8NJsNwI-BvbH&export=download",
-      "format": "3MF",
-      "date": 1788284914915
+      "title": "Pokémon - Lapras e Mimikyu",
+      "category": "POKEMOM",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1pP0LVet_lf6UQn1xAhZVNh6S_yKb8Vff",
+      "link": "https://drive.google.com/uc?id=1daQh_MibHdK7E7qkx5q-33JrXNCYg0Xy&export=download",
+      "format": "3MF",
+      "date": 1796568686513
     },
     {
       "title": "Caubói Ocidental -- Pikachu 20cm",
@@ -25775,6 +25703,70 @@
       "link": "https://drive.google.com/uc?id=1R4ZMoenauZ_u5ynAnyIZ8dwj20Eu2Exy&export=download",
       "format": "ZIP",
       "date": 1788281876397
+    },
+    {
+      "title": "Capacete_Senna",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1jQ3IDkhpKlOrzHBVL1QE0XpIJptq0Zw6",
+      "link": "https://drive.google.com/uc?id=1U2LGXf2zvcTj2l8aRXD-ghTkxKULQXK5&export=download",
+      "format": "ZIP",
+      "date": 1796576636776
+    },
+    {
+      "title": "Cowboy & Cowgirl XL",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1YdMekYnPowcELS2H25YgIezT2trn828a",
+      "link": "https://drive.google.com/uc?id=192U7cPpZRqPhrcPbM8EHUiChNR-TWpci&export=download",
+      "format": "ZIP",
+      "date": 1796568654734
+    },
+    {
+      "title": "Patrulha Canina - Liberty 17cm",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1930A_X-KwDlJN-lysHM2BTsogtkYjnxK",
+      "link": "https://drive.google.com/uc?id=1GOfnNy2HNcfIOfAxyvbEyxz__hcJwrsS&export=download",
+      "format": "3MF",
+      "date": 1796568659562
+    },
+    {
+      "title": "Tweety Bird - Piu-Piu",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1tZ-unWqyXAa-4gZ_lnYynLJ7OROwq0_v",
+      "link": "https://drive.google.com/uc?id=1BWBCxh4MvBgWCI00Mxbm1LVll356XUEV&export=download",
+      "format": "3MF",
+      "date": 1796568671847
+    },
+    {
+      "title": "Monitor+Tobi",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1rp8DtuHF-AxIaYL4jMwtHq0uSe-eqsJN",
+      "link": "https://drive.google.com/uc?id=1h5l5kpnxtgunjO3QPxjOkmgMz5Ek_fbw&export=download",
+      "format": "3MF",
+      "date": 1796568694767
+    },
+    {
+      "title": "2+org - faster",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1kMgbq7DAyWuBkbqBmcpiUQn61qXtcCfa",
+      "link": "https://drive.google.com/uc?id=1ltMUFxNRynxU2L0XFEIga1b2wSfckFIw&export=download",
+      "format": "3MF",
+      "date": 1796568699117
+    },
+    {
+      "title": "omb-stl3dbr",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1WLDva0ohBpqtIrNHO50ov9idg23Mz3bm",
+      "link": "https://drive.google.com/uc?id=1UioXm3cqhhwaKUIjlc0fuUZNXANrihfe&export=download",
+      "format": "ZIP",
+      "date": 1796568703751
+    },
+    {
+      "title": "azure-dragon-stl3dbr",
+      "category": "DIVERSOS",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1WyxZaUsCAmug1uY7nHuLNfzvdzEJzd6h",
+      "link": "https://drive.google.com/uc?id=19hfcUOF766YtO_1QCj5kGv_AVDlcsLJu&export=download",
+      "format": "3MF",
+      "date": 1796568724035
     },
     {
       "title": "3mf",
@@ -34977,6 +34969,14 @@
       "date": 1788281414824
     },
     {
+      "title": "Mascote Atletico Goianiense",
+      "category": "FUTEBOL",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1S4nZJZYWmC5UoLjIfAynt5Vebxjai6jx",
+      "link": "https://drive.google.com/uc?id=1zKO_DhzYJqT920jNJ4DUZFCygaktrnpg&export=download",
+      "format": "3MF",
+      "date": 1792586437269
+    },
+    {
       "title": "Mascote Vila Nova",
       "category": "FUTEBOL",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=192j_57yQ0tvFyudCr5kotzq2CeMbb10z",
@@ -35111,14 +35111,6 @@
       "link": "https://drive.google.com/uc?id=1jfgyGpbPQnpzJ8H5MEg_8j3U6hqKB2v6&export=download",
       "format": "RAR",
       "date": 1792778237916
-    },
-    {
-      "title": "Mascote Atletico Goianiense",
-      "category": "FUTEBOL",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1S4nZJZYWmC5UoLjIfAynt5Vebxjai6jx",
-      "link": "https://drive.google.com/uc?id=1zKO_DhzYJqT920jNJ4DUZFCygaktrnpg&export=download",
-      "format": "3MF",
-      "date": 1792586437269
     },
     {
       "title": "Kaká Ricardo 20cm",
