@@ -1,6 +1,14 @@
 {
   "catalog": [
     {
+      "title": "Cal Hampton (GTA VI)",
+      "category": "EXCLUSIVO",
+      "image": "https://drive.google.com/thumbnail?sz=w600&id=1TmQtnmsKrEK4PNdqT5l7VIN4r-hIeKZo",
+      "link": "https://drive.google.com/uc?id=1QUs1w5mI5dwU0dQtbkOwq07ctX43Kzud&export=download",
+      "format": "ZIP",
+      "date": 1796858663641
+    },
+    {
       "title": "Lucia Caminos (GTA VI)",
       "category": "EXCLUSIVO",
       "image": "https://drive.google.com/thumbnail?sz=w600&id=18SfXEJHUS-Hv_emQGuiYjrayFrJwi-T1",
@@ -2063,14 +2071,6 @@
       "link": "https://drive.google.com/uc?id=1n_nNpnwU758Hf_oAni2O23arceFhQ2qb&export=download",
       "format": "3MF",
       "date": 1789144231204
-    },
-    {
-      "title": "iron-man-stl3dbr",
-      "category": "Pasta sem nome",
-      "image": "https://drive.google.com/thumbnail?sz=w600&id=1xB__G19N8zek0hSP5Nj7phc6pMXbE_7E",
-      "link": "https://drive.google.com/uc?id=1Zv7RVm9nxY4T9CyRiFLNpvkG_qBJwhfA&export=download",
-      "format": "ZIP",
-      "date": 1796857944791
     },
     {
       "title": "Tooned+F150+Toonitruck",
